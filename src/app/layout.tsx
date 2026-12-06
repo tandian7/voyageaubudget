@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
+import { Analytics } from "@/components/Analytics";
+import { GOATCOUNTER_CODE, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -34,9 +35,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               Ils reposent sur des hypothèses explicites détaillées dans la{" "}
               <Link href="/methodologie" className="underline">méthodologie</Link>.
             </p>
-            <p>© {new Date().getFullYear()} {SITE_NAME}</p>
+            <p className="flex flex-wrap gap-x-4">
+              <span>© {new Date().getFullYear()} {SITE_NAME}</span>
+              <Link href="/mentions-legales" className="underline">Mentions légales</Link>
+              <Link href="/confidentialite" className="underline">Confidentialité</Link>
+            </p>
           </div>
         </footer>
+        {GOATCOUNTER_CODE && <Analytics code={GOATCOUNTER_CODE} />}
       </body>
     </html>
   );
