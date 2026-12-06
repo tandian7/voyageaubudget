@@ -1,0 +1,1049 @@
+{
+  "generatedAt": "2026-12-06",
+  "destinations": {
+    "maroc": {
+      "mealsPerDay": {
+        "economique": {
+          "value": 14.3,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "standard": {
+          "value": 24.6,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "confort": {
+          "value": 46,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        }
+      },
+      "localTransportPerDay": {
+        "value": 4.1,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "activitiesPerDay": {
+        "value": 8.2,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "excursion": {
+        "value": 38.4,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "accommodationPerNight": {
+        "economique": {
+          "value": 35.8,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "standard": {
+          "value": 56.3,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "confort": {
+          "value": 102.3,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        }
+      }
+    },
+    "portugal": {
+      "mealsPerDay": {
+        "economique": {
+          "value": 22,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "standard": {
+          "value": 37.7,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "confort": {
+          "value": 70.6,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        }
+      },
+      "localTransportPerDay": {
+        "value": 6.3,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "activitiesPerDay": {
+        "value": 12.6,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "excursion": {
+        "value": 58.8,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "accommodationPerNight": {
+        "economique": {
+          "value": 70,
+          "currency": "EUR",
+          "validFrom": "2026-09-19",
+          "validUntil": "2027-03-19",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Lisbonne, 3284 chambres privées actifs",
+          "updatedAt": "2026-09-19",
+          "reliability": "bonne"
+        },
+        "standard": {
+          "value": 120,
+          "currency": "EUR",
+          "validFrom": "2026-09-19",
+          "validUntil": "2027-03-19",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Lisbonne, 13674 logements entiers actifs",
+          "updatedAt": "2026-09-19",
+          "reliability": "bonne"
+        },
+        "confort": {
+          "value": 160,
+          "currency": "EUR",
+          "validFrom": "2026-09-19",
+          "validUntil": "2027-03-19",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Lisbonne, 13674 logements entiers actifs",
+          "updatedAt": "2026-09-19",
+          "reliability": "bonne"
+        }
+      }
+    },
+    "turquie": {
+      "mealsPerDay": {
+        "economique": {
+          "value": 15.2,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "standard": {
+          "value": 26.1,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "confort": {
+          "value": 48.9,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        }
+      },
+      "localTransportPerDay": {
+        "value": 4.3,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "activitiesPerDay": {
+        "value": 8.7,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "excursion": {
+        "value": 40.8,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "accommodationPerNight": {
+        "economique": {
+          "value": 51.6,
+          "currency": "EUR",
+          "validFrom": "2026-09-25",
+          "validUntil": "2027-03-25",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Istanbul, 2493 chambres privées actifs",
+          "updatedAt": "2026-09-25",
+          "reliability": "bonne"
+        },
+        "standard": {
+          "value": 62.3,
+          "currency": "EUR",
+          "validFrom": "2026-09-25",
+          "validUntil": "2027-03-25",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Istanbul, 9010 logements entiers actifs",
+          "updatedAt": "2026-09-25",
+          "reliability": "bonne"
+        },
+        "confort": {
+          "value": 90.3,
+          "currency": "EUR",
+          "validFrom": "2026-09-25",
+          "validUntil": "2027-03-25",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Istanbul, 9010 logements entiers actifs",
+          "updatedAt": "2026-09-25",
+          "reliability": "bonne"
+        }
+      }
+    },
+    "espagne": {
+      "mealsPerDay": {
+        "economique": {
+          "value": 23.2,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "standard": {
+          "value": 39.8,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "confort": {
+          "value": 74.7,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        }
+      },
+      "localTransportPerDay": {
+        "value": 6.6,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "activitiesPerDay": {
+        "value": 13.3,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "excursion": {
+        "value": 62.2,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "accommodationPerNight": {
+        "economique": {
+          "value": 80,
+          "currency": "EUR",
+          "validFrom": "2026-09-25",
+          "validUntil": "2027-03-25",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Séville, 652 chambres privées actifs",
+          "updatedAt": "2026-09-25",
+          "reliability": "bonne"
+        },
+        "standard": {
+          "value": 128,
+          "currency": "EUR",
+          "validFrom": "2026-09-25",
+          "validUntil": "2027-03-25",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Séville, 5844 logements entiers actifs",
+          "updatedAt": "2026-09-25",
+          "reliability": "bonne"
+        },
+        "confort": {
+          "value": 164,
+          "currency": "EUR",
+          "validFrom": "2026-09-25",
+          "validUntil": "2027-03-25",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Séville, 5844 logements entiers actifs",
+          "updatedAt": "2026-09-25",
+          "reliability": "bonne"
+        }
+      }
+    },
+    "italie": {
+      "mealsPerDay": {
+        "economique": {
+          "value": 24.6,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "standard": {
+          "value": 42.3,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "confort": {
+          "value": 79.2,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        }
+      },
+      "localTransportPerDay": {
+        "value": 7,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "activitiesPerDay": {
+        "value": 14.1,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "excursion": {
+        "value": 66,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "accommodationPerNight": {
+        "economique": {
+          "value": 132,
+          "currency": "EUR",
+          "validFrom": "2026-09-17",
+          "validUntil": "2027-03-17",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Rome, 5274 chambres privées actifs",
+          "updatedAt": "2026-09-17",
+          "reliability": "bonne"
+        },
+        "standard": {
+          "value": 152,
+          "currency": "EUR",
+          "validFrom": "2026-09-17",
+          "validUntil": "2027-03-17",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Rome, 20614 logements entiers actifs",
+          "updatedAt": "2026-09-17",
+          "reliability": "bonne"
+        },
+        "confort": {
+          "value": 206,
+          "currency": "EUR",
+          "validFrom": "2026-09-17",
+          "validUntil": "2027-03-17",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Rome, 20614 logements entiers actifs",
+          "updatedAt": "2026-09-17",
+          "reliability": "bonne"
+        }
+      }
+    },
+    "grece": {
+      "mealsPerDay": {
+        "economique": {
+          "value": 22.2,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "standard": {
+          "value": 38,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "confort": {
+          "value": 71.3,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        }
+      },
+      "localTransportPerDay": {
+        "value": 6.3,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "activitiesPerDay": {
+        "value": 12.7,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "excursion": {
+        "value": 59.4,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "accommodationPerNight": {
+        "economique": {
+          "value": 63,
+          "currency": "EUR",
+          "validFrom": "2026-09-22",
+          "validUntil": "2027-03-22",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Athènes, 471 chambres privées actifs",
+          "updatedAt": "2026-09-22",
+          "reliability": "bonne"
+        },
+        "standard": {
+          "value": 82,
+          "currency": "EUR",
+          "validFrom": "2026-09-22",
+          "validUntil": "2027-03-22",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Athènes, 10086 logements entiers actifs",
+          "updatedAt": "2026-09-22",
+          "reliability": "bonne"
+        },
+        "confort": {
+          "value": 110,
+          "currency": "EUR",
+          "validFrom": "2026-09-22",
+          "validUntil": "2027-03-22",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Athènes, 10086 logements entiers actifs",
+          "updatedAt": "2026-09-22",
+          "reliability": "bonne"
+        }
+      }
+    },
+    "croatie": {
+      "mealsPerDay": {
+        "economique": {
+          "value": 19.9,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "standard": {
+          "value": 34.1,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "confort": {
+          "value": 64,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        }
+      },
+      "localTransportPerDay": {
+        "value": 5.7,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "activitiesPerDay": {
+        "value": 11.4,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "excursion": {
+        "value": 53.3,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "accommodationPerNight": {
+        "economique": {
+          "value": 49.8,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "standard": {
+          "value": 78.2,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "confort": {
+          "value": 142.2,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        }
+      }
+    },
+    "thailande": {
+      "mealsPerDay": {
+        "economique": {
+          "value": 10.9,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "standard": {
+          "value": 18.7,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "confort": {
+          "value": 35.1,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        }
+      },
+      "localTransportPerDay": {
+        "value": 3.1,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "activitiesPerDay": {
+        "value": 6.2,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "excursion": {
+        "value": 29.2,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "accommodationPerNight": {
+        "economique": {
+          "value": 32.6,
+          "currency": "EUR",
+          "validFrom": "2026-09-22",
+          "validUntil": "2027-03-22",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Bangkok, 3505 chambres privées actifs",
+          "updatedAt": "2026-09-22",
+          "reliability": "bonne"
+        },
+        "standard": {
+          "value": 40.4,
+          "currency": "EUR",
+          "validFrom": "2026-09-22",
+          "validUntil": "2027-03-22",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Bangkok, 8014 logements entiers actifs",
+          "updatedAt": "2026-09-22",
+          "reliability": "bonne"
+        },
+        "confort": {
+          "value": 58.5,
+          "currency": "EUR",
+          "validFrom": "2026-09-22",
+          "validUntil": "2027-03-22",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Bangkok, 8014 logements entiers actifs",
+          "updatedAt": "2026-09-22",
+          "reliability": "bonne"
+        }
+      }
+    },
+    "vietnam": {
+      "mealsPerDay": {
+        "economique": {
+          "value": 10.1,
+          "currency": "EUR",
+          "validFrom": "2024-07-01",
+          "validUntil": "2025-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2024-07-01",
+          "reliability": "faible"
+        },
+        "standard": {
+          "value": 17.3,
+          "currency": "EUR",
+          "validFrom": "2024-07-01",
+          "validUntil": "2025-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2024-07-01",
+          "reliability": "faible"
+        },
+        "confort": {
+          "value": 32.4,
+          "currency": "EUR",
+          "validFrom": "2024-07-01",
+          "validUntil": "2025-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2024-07-01",
+          "reliability": "faible"
+        }
+      },
+      "localTransportPerDay": {
+        "value": 2.9,
+        "currency": "EUR",
+        "validFrom": "2024-07-01",
+        "validUntil": "2025-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2024-07-01",
+        "reliability": "faible"
+      },
+      "activitiesPerDay": {
+        "value": 5.8,
+        "currency": "EUR",
+        "validFrom": "2024-07-01",
+        "validUntil": "2025-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2024-07-01",
+        "reliability": "faible"
+      },
+      "excursion": {
+        "value": 27,
+        "currency": "EUR",
+        "validFrom": "2024-07-01",
+        "validUntil": "2025-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2024-07-01",
+        "reliability": "faible"
+      },
+      "accommodationPerNight": {
+        "economique": {
+          "value": 25.2,
+          "currency": "EUR",
+          "validFrom": "2024-07-01",
+          "validUntil": "2025-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2024-07-01",
+          "reliability": "faible"
+        },
+        "standard": {
+          "value": 39.6,
+          "currency": "EUR",
+          "validFrom": "2024-07-01",
+          "validUntil": "2025-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2024-07-01",
+          "reliability": "faible"
+        },
+        "confort": {
+          "value": 72,
+          "currency": "EUR",
+          "validFrom": "2024-07-01",
+          "validUntil": "2025-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2024-07-01",
+          "reliability": "faible"
+        }
+      }
+    },
+    "japon": {
+      "mealsPerDay": {
+        "economique": {
+          "value": 23.4,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "standard": {
+          "value": 40,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "confort": {
+          "value": 75.1,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        }
+      },
+      "localTransportPerDay": {
+        "value": 6.7,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "activitiesPerDay": {
+        "value": 13.3,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "excursion": {
+        "value": 62.6,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "accommodationPerNight": {
+        "economique": {
+          "value": 88.7,
+          "currency": "EUR",
+          "validFrom": "2026-09-25",
+          "validUntil": "2027-03-25",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Tokyo, 3629 chambres privées actifs",
+          "updatedAt": "2026-09-25",
+          "reliability": "bonne"
+        },
+        "standard": {
+          "value": 92,
+          "currency": "EUR",
+          "validFrom": "2026-09-25",
+          "validUntil": "2027-03-25",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Tokyo, 22992 logements entiers actifs",
+          "updatedAt": "2026-09-25",
+          "reliability": "bonne"
+        },
+        "confort": {
+          "value": 125.8,
+          "currency": "EUR",
+          "validFrom": "2026-09-25",
+          "validUntil": "2027-03-25",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Tokyo, 22992 logements entiers actifs",
+          "updatedAt": "2026-09-25",
+          "reliability": "bonne"
+        }
+      }
+    },
+    "mexique": {
+      "mealsPerDay": {
+        "economique": {
+          "value": 19.9,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "standard": {
+          "value": 34.1,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "confort": {
+          "value": 63.9,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        }
+      },
+      "localTransportPerDay": {
+        "value": 5.7,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "activitiesPerDay": {
+        "value": 11.4,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "excursion": {
+        "value": 53.3,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "accommodationPerNight": {
+        "economique": {
+          "value": 38.3,
+          "currency": "EUR",
+          "validFrom": "2026-09-23",
+          "validUntil": "2027-03-23",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Mexico, 6217 chambres privées actifs",
+          "updatedAt": "2026-09-23",
+          "reliability": "bonne"
+        },
+        "standard": {
+          "value": 61.7,
+          "currency": "EUR",
+          "validFrom": "2026-09-23",
+          "validUntil": "2027-03-23",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Mexico, 15828 logements entiers actifs",
+          "updatedAt": "2026-09-23",
+          "reliability": "bonne"
+        },
+        "confort": {
+          "value": 84,
+          "currency": "EUR",
+          "validFrom": "2026-09-23",
+          "validUntil": "2027-03-23",
+          "source": "Inside Airbnb (insideairbnb.com), licence CC BY 4.0 — Mexico, 15828 logements entiers actifs",
+          "updatedAt": "2026-09-23",
+          "reliability": "bonne"
+        }
+      }
+    },
+    "senegal": {
+      "mealsPerDay": {
+        "economique": {
+          "value": 13.2,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "standard": {
+          "value": 22.6,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "confort": {
+          "value": 42.3,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        }
+      },
+      "localTransportPerDay": {
+        "value": 3.8,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "activitiesPerDay": {
+        "value": 7.5,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "excursion": {
+        "value": 35.3,
+        "currency": "EUR",
+        "validFrom": "2025-07-01",
+        "validUntil": "2026-01-01",
+        "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+        "updatedAt": "2025-07-01",
+        "reliability": "faible"
+      },
+      "accommodationPerNight": {
+        "economique": {
+          "value": 32.9,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "standard": {
+          "value": 51.7,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        },
+        "confort": {
+          "value": 94.1,
+          "currency": "EUR",
+          "validFrom": "2025-07-01",
+          "validUntil": "2026-01-01",
+          "source": "Banque mondiale, niveau des prix à la consommation (PA.NUS.PRVT.PP / PA.NUS.FCRF) appliqué à un panier de référence France",
+          "updatedAt": "2025-07-01",
+          "reliability": "faible"
+        }
+      }
+    }
+  }
+}

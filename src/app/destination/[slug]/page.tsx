@@ -5,6 +5,7 @@ import { Suspense } from "react";
 import { BudgetCalculator } from "@/components/BudgetCalculator";
 import { CalculatorFromUrl } from "@/components/CalculatorFromUrl";
 import { EstimateNotice } from "@/components/EstimateNotice";
+import { SourcesList } from "@/components/SourcesList";
 import { destinationRepository } from "@/data/repository";
 import { estimateTripBudget } from "@/domain/budget";
 import { formatEuros } from "@/domain/format";
@@ -100,6 +101,8 @@ export default async function DestinationPage({ params }: Props) {
           </ul>
         </InfoCard>
       </section>
+
+      <SourcesList destination={destination} />
     </article>
   );
 }

@@ -28,7 +28,9 @@ Variables de build : `NEXT_PUBLIC_BASE_PATH` (sous-dossier, `/voyageaubudget` su
 
 ## Données
 
-Les coûts de `src/data/destinations.ts` sont des **estimations éditoriales indicatives** (fiabilité « faible » pour les vols, « moyenne » ailleurs).
+**Mise à jour automatique** : `npm run data:update` (lancé chaque mois par `.github/workflows/update-data.yml`) récupère les taux BCE, le niveau des prix de la Banque mondiale et les prix d'hébergement Inside Airbnb (CC BY 4.0), puis écrit `src/data/generated/costs.json`, qui remplace les valeurs éditoriales correspondantes. Connecteurs isolés dans `src/data/sources/`, agrégation (médiane, centiles, fiabilité) testée dans `src/data/summarize.ts`.
+
+Les coûts restants de `src/data/destinations.ts` (vols, formalités) sont des **estimations éditoriales indicatives** (fiabilité « faible » pour les vols, « moyenne » ailleurs).
 Chaque estimation porte une valeur, une devise, une période de validité, une source, une date de mise à jour et un niveau de fiabilité.
 Elles doivent être vérifiées et sourcées avant le lancement public.
 

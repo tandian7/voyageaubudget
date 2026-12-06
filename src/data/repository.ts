@@ -1,5 +1,7 @@
 import type { Destination } from "@/domain/types";
 import { DESTINATIONS } from "./destinations";
+import generated from "./generated/costs.json";
+import { withGeneratedCosts, type GeneratedCostsFile } from "./generated-costs";
 
 /**
  * Accès aux destinations. L'implémentation en mémoire pourra être remplacée
@@ -21,4 +23,6 @@ export function createInMemoryRepository(destinations: Destination[]): Destinati
   };
 }
 
-export const destinationRepository: DestinationRepository = createInMemoryRepository(DESTINATIONS);
+export const destinationRepository: DestinationRepository = createInMemoryRepository(
+  withGeneratedCosts(DESTINATIONS, generated as GeneratedCostsFile),
+);
