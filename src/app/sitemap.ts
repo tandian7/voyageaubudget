@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { destinationRepository } from "@/data/repository";
+import { estimateTripBudget } from "@/domain/budget";
 import { budgetPageSlugs } from "@/domain/seo";
+import { REFERENCE_TRIP } from "@/lib/trip-query";
 import { SITE_URL } from "@/lib/site";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -11,7 +13,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE_URL}/methodologie`, changeFrequency: "monthly", priority: 0.3 },
     ...destinations.map((d) => ({
       url: `${SITE_URL}/destination/${d.slug}`,
-      lastModified: d.costs.flight.paris.updatedAt,
+      lastModified: estimateTripBudget(d, REFERENCE_TRIP).updatedAt,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),

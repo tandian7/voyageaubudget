@@ -1,7 +1,6 @@
 import { formatEuros } from "@/domain/format";
 import type { BudgetEstimate } from "@/domain/types";
-
-const RELIABILITY_LABEL = { faible: "faible", moyenne: "moyenne", bonne: "bonne" } as const;
+import { EstimateNotice } from "./EstimateNotice";
 
 export function BudgetBreakdown({ estimate, travellers, days }: { estimate: BudgetEstimate; travellers: number; days: number }) {
   const max = Math.max(...estimate.lines.map((l) => l.amount), 1);
@@ -30,10 +29,7 @@ export function BudgetBreakdown({ estimate, travellers, days }: { estimate: Budg
           ))}
         </tbody>
       </table>
-      <p className="text-xs text-stone-500">
-        Fiabilité de l&apos;estimation : <strong>{RELIABILITY_LABEL[estimate.reliability]}</strong> · données mises à jour le{" "}
-        {new Date(estimate.updatedAt).toLocaleDateString("fr-FR")}. Estimation indicative, hors tarifs réellement disponibles.
-      </p>
+      <EstimateNotice estimate={estimate} />
     </div>
   );
 }

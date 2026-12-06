@@ -1,5 +1,5 @@
 import type { SearchCriteria } from "@/domain/search";
-import { COMFORTS, MONTHS, ORIGINS, TRIP_TYPES } from "@/lib/trip-query";
+import { COMFORTS, LIMITS, MONTHS, ORIGINS, TRIP_TYPES } from "@/lib/trip-query";
 
 const field = "mt-1 w-full rounded-lg border border-stone-300 bg-white px-3 py-2 focus:border-brand-500 focus:outline-none";
 const label = "block text-sm font-medium text-stone-700";
@@ -10,7 +10,7 @@ export function SearchForm({ initial }: { initial: SearchCriteria }) {
     <form action="/recherche" method="get" className="grid gap-4 rounded-2xl bg-white p-5 shadow-sm ring-1 ring-stone-200 sm:grid-cols-2 lg:grid-cols-4">
       <label className={label}>
         Budget total (€)
-        <input name="budget" type="number" min={100} max={50000} step={50} defaultValue={initial.budget} required className={field} />
+        <input name="budget" type="number" min={LIMITS.budget.min} max={LIMITS.budget.max} step={50} defaultValue={initial.budget} required className={field} />
       </label>
       <label className={label}>
         Départ
@@ -20,11 +20,11 @@ export function SearchForm({ initial }: { initial: SearchCriteria }) {
       </label>
       <label className={label}>
         Durée (jours)
-        <input name="jours" type="number" min={2} max={30} defaultValue={initial.days} required className={field} />
+        <input name="jours" type="number" min={LIMITS.days.min} max={LIMITS.days.max} defaultValue={initial.days} required className={field} />
       </label>
       <label className={label}>
         Voyageurs
-        <input name="voyageurs" type="number" min={1} max={8} defaultValue={initial.travellers} required className={field} />
+        <input name="voyageurs" type="number" min={LIMITS.travellers.min} max={LIMITS.travellers.max} defaultValue={initial.travellers} required className={field} />
       </label>
       <label className={label}>
         Confort

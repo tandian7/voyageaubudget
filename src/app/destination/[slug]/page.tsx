@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BudgetCalculator } from "@/components/BudgetCalculator";
+import { EstimateNotice } from "@/components/EstimateNotice";
 import { destinationRepository } from "@/data/repository";
 import { estimateTripBudget } from "@/domain/budget";
 import { formatEuros } from "@/domain/format";
 import type { Destination } from "@/domain/types";
-import { MONTHS, parseTripQuery } from "@/lib/trip-query";
+import { MONTHS, parseTripQuery, REFERENCE_TRIP } from "@/lib/trip-query";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -19,12 +20,10 @@ export async function generateStaticParams() {
   return (await destinationRepository.list()).map((d) => ({ slug: d.slug }));
 }
 
-const WEEK_SOLO = { origin: "paris", days: 7, travellers: 1, comfort: "standard" } as const;
-
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const destination = await destinationRepository.getBySlug((await params).slug);
   if (!destination) return {};
-  const week = estimateTripBudget(destination, WEEK_SOLO);
+  const week = estimateTripBudget(destination, REFERENCE_TRIP);
   return {
     title: `Budget pour voyager : ${destination.name}, combien ça coûte ?`,
     description: `Combien coûte un voyage ${destination.name} ? Environ ${formatEuros(week.total)} pour une semaine en solo au départ de Paris. Détail vol, hébergement, repas, transport et activités.`,
@@ -41,6 +40,7 @@ export default async function DestinationPage({ params, searchParams }: Props) {
     .map((slug) => all.find((d) => d.slug === slug))
     .filter((d): d is Destination => d !== undefined);
   const c = destination.costs;
+  const reference = estimateTripBudget(destination, REFERENCE_TRIP);
 
   return (
     <article className="space-y-10">
@@ -59,6 +59,9 @@ export default async function DestinationPage({ params, searchParams }: Props) {
 
       <section className="grid gap-4 sm:grid-cols-2">
         <InfoCard title="Coûts de référence">
+          <p className="mb-2 font-medium">
+            Budget moyen : ~{formatEuros(reference.perDay)} / jour en solo (vol compris, 7 jours, confort standard)
+          </p>
           <ul className="space-y-1">
             <li>Vol A/R depuis Paris : ~{formatEuros(c.flight.paris.value)} / pers.</li>
             <li>
@@ -67,8 +70,10 @@ export default async function DestinationPage({ params, searchParams }: Props) {
             </li>
             <li>Repas / jour / pers. : {formatEuros(c.mealsPerDay.economique.value)} à {formatEuros(c.mealsPerDay.confort.value)}</li>
             <li>Transport local / jour : ~{formatEuros(c.localTransportPerDay.value)}</li>
+            <li>Activités et entrées / jour : ~{formatEuros(c.activitiesPerDay.value)}</li>
             <li>Excursion à la journée : ~{formatEuros(c.excursion.value)}</li>
           </ul>
+          <EstimateNotice estimate={reference} />
         </InfoCard>
         <InfoCard title="Meilleure période">
           <p>{destination.bestMonths.map((m) => MONTHS[m - 1]).join(", ")}.</p>

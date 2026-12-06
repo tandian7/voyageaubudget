@@ -3,6 +3,7 @@ import Link from "next/link";
 import { destinationRepository } from "@/data/repository";
 import { estimateTripBudget } from "@/domain/budget";
 import { formatEuros } from "@/domain/format";
+import { REFERENCE_TRIP } from "@/lib/trip-query";
 
 export const metadata: Metadata = {
   title: "Toutes les destinations et leur budget",
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
 export default async function DestinationsPage() {
   const destinations = await destinationRepository.list();
   const rows = destinations
-    .map((d) => ({ d, est: estimateTripBudget(d, { origin: "paris", days: 7, travellers: 1, comfort: "standard" }) }))
+    .map((d) => ({ d, est: estimateTripBudget(d, REFERENCE_TRIP) }))
     .sort((a, b) => a.est.total - b.est.total);
   return (
     <div className="space-y-4">

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { formatEuros } from "@/domain/format";
 import type { SearchCriteria, SearchResult } from "@/domain/search";
 import { toTripQuery } from "@/lib/trip-query";
+import { EstimateNotice } from "./EstimateNotice";
 import { FeasibilityBadge } from "./FeasibilityBadge";
 
 export function ResultCard({ result, criteria }: { result: SearchResult; criteria: SearchCriteria }) {
@@ -21,6 +22,7 @@ export function ResultCard({ result, criteria }: { result: SearchResult; criteri
         <p className="text-sm text-stone-500">
           {destination.region} · {destination.flightDurationHours} h de vol · {formatEuros(estimate.perPerson)} / pers.
         </p>
+        <EstimateNotice estimate={estimate} />
       </div>
       <div className="flex items-center gap-4 sm:text-right">
         <div>
