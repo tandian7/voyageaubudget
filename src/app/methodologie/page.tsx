@@ -5,7 +5,7 @@ import { TIGHT_THRESHOLD } from "@/domain/search";
 export const metadata: Metadata = {
   title: "Méthodologie des estimations",
   description: "Comment VoyageAuBudget calcule le coût d'un voyage : hypothèses, sources et niveau de fiabilité.",
-  alternates: { canonical: "/methodologie" },
+  alternates: { canonical: "methodologie/" },
 };
 
 const pct = (n: number) => `${Math.round(n * 100)} %`;

@@ -1,18 +1,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 import { BudgetCalculator } from "@/components/BudgetCalculator";
+import { CalculatorFromUrl } from "@/components/CalculatorFromUrl";
 import { EstimateNotice } from "@/components/EstimateNotice";
 import { destinationRepository } from "@/data/repository";
 import { estimateTripBudget } from "@/domain/budget";
 import { formatEuros } from "@/domain/format";
 import type { Destination } from "@/domain/types";
-import { MONTHS, parseTripQuery, REFERENCE_TRIP } from "@/lib/trip-query";
+import { DEFAULT_CRITERIA, MONTHS, REFERENCE_TRIP } from "@/lib/trip-query";
 
-type Props = {
-  params: Promise<{ slug: string }>;
-  searchParams: Promise<Record<string, string | string[] | undefined>>;
-};
+type Props = { params: Promise<{ slug: string }> };
 
 export const dynamicParams = false;
 
@@ -27,14 +26,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `Budget pour voyager : ${destination.name}, combien ça coûte ?`,
     description: `Combien coûte un voyage ${destination.name} ? Environ ${formatEuros(week.total)} pour une semaine en solo au départ de Paris. Détail vol, hébergement, repas, transport et activités.`,
-    alternates: { canonical: `/destination/${destination.slug}` },
+    alternates: { canonical: `destination/${destination.slug}/` },
   };
 }
 
-export default async function DestinationPage({ params, searchParams }: Props) {
+export default async function DestinationPage({ params }: Props) {
   const destination = await destinationRepository.getBySlug((await params).slug);
   if (!destination) notFound();
-  const { origin, days, travellers, comfort } = parseTripQuery(await searchParams);
+  const { origin, days, travellers, comfort } = DEFAULT_CRITERIA;
   const all = await destinationRepository.list();
   const similar = destination.similar
     .map((slug) => all.find((d) => d.slug === slug))
@@ -54,7 +53,9 @@ export default async function DestinationPage({ params, searchParams }: Props) {
 
       <section className="space-y-3">
         <h2 className="text-xl font-semibold">Calculez votre budget</h2>
-        <BudgetCalculator destination={destination} initial={{ origin, days, travellers, comfort }} />
+        <Suspense fallback={<BudgetCalculator destination={destination} initial={{ origin, days, travellers, comfort }} />}>
+          <CalculatorFromUrl destination={destination} />
+        </Suspense>
       </section>
 
       <section className="grid gap-4 sm:grid-cols-2">

@@ -1,4 +1,5 @@
 import type { SearchCriteria } from "@/domain/search";
+import { BASE_PATH } from "@/lib/site";
 import { COMFORTS, LIMITS, MONTHS, ORIGINS, TRIP_TYPES } from "@/lib/trip-query";
 
 const field = "mt-1 w-full rounded-lg border border-stone-300 bg-white px-3 py-2 focus:border-brand-500 focus:outline-none";
@@ -7,7 +8,7 @@ const label = "block text-sm font-medium text-stone-700";
 /** Formulaire GET : fonctionne sans JavaScript et produit des URL partageables. */
 export function SearchForm({ initial }: { initial: SearchCriteria }) {
   return (
-    <form action="/recherche" method="get" className="grid gap-4 rounded-2xl bg-white p-5 shadow-sm ring-1 ring-stone-200 sm:grid-cols-2 lg:grid-cols-4">
+    <form action={`${BASE_PATH}/recherche/`} method="get" className="grid gap-4 rounded-2xl bg-white p-5 shadow-sm ring-1 ring-stone-200 sm:grid-cols-2 lg:grid-cols-4">
       <label className={label}>
         Budget total (€)
         <input name="budget" type="number" min={LIMITS.budget.min} max={LIMITS.budget.max} step={50} defaultValue={initial.budget} required className={field} />

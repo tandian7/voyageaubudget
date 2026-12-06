@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: { absolute: loaded.page.title },
     description: loaded.page.description,
-    alternates: { canonical: `/${loaded.page.slug}` },
+    alternates: { canonical: `${loaded.page.slug}/` },
   };
 }
 

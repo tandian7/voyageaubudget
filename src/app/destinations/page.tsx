@@ -8,7 +8,7 @@ import { REFERENCE_TRIP } from "@/lib/trip-query";
 export const metadata: Metadata = {
   title: "Toutes les destinations et leur budget",
   description: "Budget estimé d'une semaine pour chaque destination au départ de Paris : vol, hébergement, repas et activités.",
-  alternates: { canonical: "/destinations" },
+  alternates: { canonical: "destinations/" },
 };
 
 export default async function DestinationsPage() {
