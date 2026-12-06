@@ -30,9 +30,9 @@ const COMFORTS: Comfort[] = ["economique", "standard", "confort"];
  * confort = logement entier (médiane).
  */
 const AIRBNB_TIERS: Record<Comfort, { kind: keyof NightlyPrices; percentile: number; label: string }> = {
-  economique: { kind: "room", percentile: 0.5, label: "chambres privées" },
-  standard: { kind: "entireHome", percentile: 0.25, label: "logements entiers" },
-  confort: { kind: "entireHome", percentile: 0.5, label: "logements entiers" },
+  economique: { kind: "room", percentile: 0.5, label: "chambres privées actives" },
+  standard: { kind: "entireHome", percentile: 0.25, label: "logements entiers actifs" },
+  confort: { kind: "entireHome", percentile: 0.5, label: "logements entiers actifs" },
 };
 
 const previous = JSON.parse(readFileSync(OUTPUT, "utf8")) as GeneratedCostsFile;
@@ -98,7 +98,7 @@ try {
       const tiers = Object.fromEntries(
         COMFORTS.map((c) => {
           const { kind, percentile, label } = AIRBNB_TIERS[c];
-          const source = `${INSIDE_AIRBNB_SOURCE} — ${city.label}, ${prices[kind].length} ${label} actifs`;
+          const source = `${INSIDE_AIRBNB_SOURCE} — ${city.label}, ${prices[kind].length} ${label}`;
           return [c, summarize(prices[kind], source, percentile)];
         }),
       ) as Record<Comfort, Estimate>;
