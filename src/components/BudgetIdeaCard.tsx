@@ -17,8 +17,7 @@ export function BudgetIdeaCard({ idea, tone = "paper" }: { idea: BudgetInspirati
   const hasLanding = (BUDGET_PAGE_AMOUNTS as readonly number[]).includes(budget);
   return (
     <article className={`flex h-full flex-col rounded-[var(--radius-card)] p-6 ${TONES[tone]}`}>
-      <p className="eyebrow">Où partir avec</p>
-      <h3 className="mt-2 font-display text-7xl leading-none text-forest">
+      <h3 className="font-display text-7xl leading-none text-forest">
         {formatEuros(budget).replace(/ €$/, "")}
         <span className="text-4xl text-coral-ink"> €</span>
       </h3>
@@ -40,14 +39,13 @@ export function BudgetIdeaCard({ idea, tone = "paper" }: { idea: BudgetInspirati
         </ul>
       ) : (
         closest && (
-          <p className="mt-5 border-y border-ink/10 py-3 text-sm leading-relaxed">
-            Aucun séjour avec vol ne tient dans ce budget pour l&apos;instant. Le plus proche est{" "}
-            <Link href={`/destination/${closest.destination.slug}?${toTripQuery(criteria)}`} className="link">
-              {closest.destination.name}
-            </Link>{" "}
-            à <span className="figure">{formatEuros(closest.estimate.total)}</span> pour {criteria.days} jours.
-            <span className="annotation mt-1 block text-base">Essayez un séjour plus court ou un confort plus simple.</span>
-          </p>
+          <div className="mt-5">
+            <p className="text-sm leading-relaxed">Aucun séjour avec vol ne tient encore dans ce budget. Voici le plus proche.</p>
+            <Link href={`/destination/${closest.destination.slug}?${toTripQuery(criteria)}`} className="mt-3 flex items-baseline justify-between gap-3 border-y border-ink/10 py-2.5 font-semibold hover:text-forest">
+              <span>{closest.destination.name}</span>
+              <span className="figure text-forest">{formatEuros(closest.estimate.total)}</span>
+            </Link>
+          </div>
         )
       )}
 

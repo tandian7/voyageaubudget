@@ -12,18 +12,6 @@ export function recommendedStay(flightDurationHours: number): string {
   return "10 à 15 jours";
 }
 
-export const SEASONS = [
-  { key: "printemps", label: "Printemps", months: [3, 4, 5] },
-  { key: "ete", label: "Été", months: [6, 7, 8] },
-  { key: "automne", label: "Automne", months: [9, 10, 11] },
-  { key: "hiver", label: "Hiver", months: [12, 1, 2] },
-] as const;
-
-/** Destinations dont au moins un des mois de la saison fait partie des meilleurs mois. */
-export function destinationsInSeason<T extends Pick<Destination, "bestMonths">>(destinations: T[], months: readonly number[]): T[] {
-  return destinations.filter((d) => d.bestMonths.some((m) => months.includes(m)));
-}
-
 export interface BudgetInspiration {
   budget: number;
   criteria: SearchCriteria;

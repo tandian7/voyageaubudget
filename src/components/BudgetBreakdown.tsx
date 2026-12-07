@@ -9,22 +9,21 @@ export function BudgetBreakdown({ estimate, travellers, days }: { estimate: Budg
   const total = Math.max(estimate.total, 1);
   return (
     <div className="space-y-6">
-      <dl className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+      <dl className="grid gap-3 sm:grid-cols-3">
         <Stat label="Budget total" value={formatEuros(estimate.total)} strong />
-        <Stat label={`Par personne (${travellers})`} value={formatEuros(estimate.perPerson)} />
-        <Stat label={`Par jour (${days} j)`} value={formatEuros(estimate.perDay)} />
-        <Stat label="Avant / pendant" value={`${formatEuros(estimate.beforeTrip)} / ${formatEuros(estimate.duringTrip)}`} small />
+        <Stat label={travellers > 1 ? `Par personne, à ${travellers}` : "Par personne"} value={formatEuros(estimate.perPerson)} />
+        <Stat label={`Par jour, sur ${days} jours`} value={formatEuros(estimate.perDay)} />
       </dl>
 
-      <div className="space-y-2" aria-hidden>
-        <div className="flex h-3 overflow-hidden rounded-full bg-sage">
+      <div className="space-y-2">
+        <div className="flex h-3 overflow-hidden rounded-full bg-sage" aria-hidden>
           {estimate.lines.filter((l) => l.amount > 0).map((l) => (
             <span key={l.category} title={`${l.label} : ${formatEuros(l.amount)}`} className={`${PHASE_COLOR[l.phase]} border-r-2 border-paper last:border-0`} style={{ width: `${(l.amount / total) * 100}%` }} />
           ))}
         </div>
         <p className="flex gap-4 text-xs font-semibold text-muted">
-          <span className="inline-flex items-center gap-1.5"><span className="size-2.5 rounded-full bg-forest" />Avant le départ</span>
-          <span className="inline-flex items-center gap-1.5"><span className="size-2.5 rounded-full bg-coral" />Sur place</span>
+          <span className="inline-flex items-center gap-1.5"><span className="size-2.5 rounded-full bg-forest" />Avant le départ, {formatEuros(estimate.beforeTrip)}</span>
+          <span className="inline-flex items-center gap-1.5"><span className="size-2.5 rounded-full bg-coral" />Sur place, {formatEuros(estimate.duringTrip)}</span>
         </p>
       </div>
 
@@ -52,11 +51,11 @@ export function BudgetBreakdown({ estimate, travellers, days }: { estimate: Budg
   );
 }
 
-function Stat({ label, value, strong, small }: { label: string; value: string; strong?: boolean; small?: boolean }) {
+function Stat({ label, value, strong }: { label: string; value: string; strong?: boolean }) {
   return (
     <div className={`rounded-2xl p-4 ${strong ? "bg-forest text-cream" : "bg-sage/70 text-forest"}`}>
       <dt className={`text-[0.7rem] font-bold tracking-wider uppercase ${strong ? "text-sage" : "text-muted"}`}>{label}</dt>
-      <dd className={`figure mt-1 ${small ? "text-lg" : strong ? "text-3xl" : "text-2xl"}`}>{value}</dd>
+      <dd className={`figure mt-1 ${strong ? "text-3xl" : "text-2xl"}`}>{value}</dd>
     </div>
   );
 }

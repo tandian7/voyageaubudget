@@ -4,7 +4,6 @@ import { CalculatorIcon, CompareIcon, CompassIcon, PieIcon } from "@/components/
 import { BudgetIdeaCard } from "@/components/BudgetIdeaCard";
 import { DestinationCard } from "@/components/DestinationCard";
 import { SearchForm } from "@/components/SearchForm";
-import { SeasonGrid } from "@/components/SeasonGrid";
 import { SectionHeading, Stamp } from "@/components/ui/Editorial";
 import { destinationRepository } from "@/data/repository";
 import { estimateTripBudget } from "@/domain/budget";
@@ -12,8 +11,8 @@ import { budgetInspiration } from "@/domain/editorial";
 import { formatEuros } from "@/domain/format";
 import { DEFAULT_CRITERIA, REFERENCE_TRIP } from "@/lib/trip-query";
 
-/** Sélection « à la une » : une destination par grande région, la première en grand format. */
-const FEATURED = ["portugal", "maroc", "japon", "grece", "vietnam", "mexique"];
+/** Sélection « à la une » : trois destinations de régions et de budgets différents. */
+const FEATURED = ["portugal", "maroc", "japon"];
 const HERO_DESTINATION = "portugal";
 const INSPIRATION_BUDGETS = [300, 500, 1000];
 
@@ -23,43 +22,30 @@ export default async function HomePage() {
   const featured = [
     ...FEATURED.map((slug) => withEstimates.find((x) => x.d.slug === slug)).filter((x) => x !== undefined),
     ...withEstimates.filter((x) => !FEATURED.includes(x.d.slug)),
-  ].slice(0, 6);
+  ].slice(0, 3);
   const hero = withEstimates.find((x) => x.d.slug === HERO_DESTINATION) ?? withEstimates[0];
   const ideas = INSPIRATION_BUDGETS.map((b) => budgetInspiration(destinations, b));
   const lineCount = hero.est.lines.length;
-  // Repère « dès » : la semaine la moins chère en confort économique, solo, départ de Paris.
-  const cheapestWeek = Math.min(...destinations.map((d) => estimateTripBudget(d, { ...REFERENCE_TRIP, comfort: "economique" }).total));
 
   return (
     <>
-      {/* Hero */}
-      <section className="shell pt-10 sm:pt-14 lg:pt-20">
-        <div className="grid items-center gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
-          <div className="rise space-y-7">
-            <h1 className="text-[3.25rem] leading-[0.95] sm:text-7xl lg:text-[5.5rem]">
+      {/* Hero : le budget d'abord */}
+      <section className="shell pt-10 sm:pt-14 lg:pt-16">
+        <div className="grid items-center gap-12 lg:grid-cols-[1.2fr_0.8fr] lg:gap-14">
+          <div className="space-y-7">
+            <h1 className="rise text-[3.1rem] leading-[0.95] sm:text-7xl lg:text-[4.9rem]">
               Le voyage qui correspond à <em className="brush text-coral-ink">votre budget.</em>
             </h1>
-            <p className="max-w-xl text-lg leading-relaxed text-muted sm:text-xl">
+            <p className="rise-2 max-w-xl text-lg leading-relaxed text-muted sm:text-xl">
               Découvrez où partir, combien prévoir et comment profiter pleinement de votre prochain voyage sans dépasser votre
               budget.
             </p>
-            <dl className="flex flex-wrap gap-x-8 gap-y-3 text-sm">
-              <div>
-                <dt className="text-muted">Destinations</dt>
-                <dd className="figure text-2xl text-forest">{destinations.length}</dd>
-              </div>
-              <div>
-                <dt className="text-muted">Postes de dépenses</dt>
-                <dd className="figure text-2xl text-forest">{lineCount}</dd>
-              </div>
-              <div>
-                <dt className="text-muted">Une semaine dès</dt>
-                <dd className="figure text-2xl text-forest">{formatEuros(cheapestWeek)}</dd>
-              </div>
-            </dl>
+            <div id="recherche" className="rise-3 relative z-10 scroll-mt-24">
+              <SearchForm initial={DEFAULT_CRITERIA} destinations={destinations.map((d) => ({ slug: d.slug, name: d.name }))} />
+            </div>
           </div>
 
-          <figure className="rise-2 relative mx-auto w-full max-w-md lg:max-w-none">
+          <figure className="rise-2 relative mx-auto w-full max-w-sm lg:max-w-none">
             <div className="relative aspect-[4/5] overflow-hidden rounded-t-[999px] rounded-b-[2rem] ring-1 ring-line">
               <DestinationVisual destination={hero.d} className="absolute inset-0 size-full" priority flightPath />
             </div>
@@ -76,10 +62,6 @@ export default async function HomePage() {
             </figcaption>
           </figure>
         </div>
-
-        <div id="recherche" className="rise-3 relative z-10 mt-16 lg:mt-14">
-          <SearchForm initial={DEFAULT_CRITERIA} destinations={destinations.map((d) => ({ slug: d.slug, name: d.name }))} />
-        </div>
       </section>
 
       {/* Destinations */}
@@ -90,9 +72,9 @@ export default async function HomePage() {
           action={<Link href="/destinations" className="btn-ghost">Les {destinations.length} destinations</Link>}
         />
         <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {featured.map(({ d, est }, i) => (
-            <li key={d.slug} className={i === 0 ? "sm:col-span-2 lg:row-span-2" : ""}>
-              <DestinationCard destination={d} estimate={est} feature={i === 0} />
+          {featured.map(({ d, est }) => (
+            <li key={d.slug}>
+              <DestinationCard destination={d} estimate={est} />
             </li>
           ))}
         </ul>
@@ -112,7 +94,6 @@ export default async function HomePage() {
             </li>
           ))}
         </ul>
-        <SeasonGrid destinations={destinations} />
       </section>
 
       {/* Outils */}
@@ -136,7 +117,7 @@ export default async function HomePage() {
               title="Calculateur de séjour"
               text="Changez la durée, le nombre de voyageurs, la ville de départ ou le confort, l'estimation suit en direct."
               href={`/destination/${hero.d.slug}#calculateur`}
-              cta={`Essayer avec ${hero.d.name}`}
+              cta="Ouvrir le calculateur"
             />
             <ToolCard
               icon={<PieIcon className="size-6" />}
@@ -156,20 +137,6 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* Transparence */}
-      <section className="shell mt-24">
-        <div className="grid gap-8 border-y border-line py-12 md:grid-cols-[auto_1fr_auto] md:items-center">
-          <p className="font-display text-6xl leading-none text-coral-ink" aria-hidden>“</p>
-          <div className="space-y-2">
-            <p className="font-display text-3xl leading-tight text-forest sm:text-4xl">Des estimations, pas des promesses.</p>
-            <p className="max-w-2xl text-muted">
-              Chaque montant indique sa source, sa date de mise à jour et son niveau de fiabilité. Nos hypothèses de calcul
-              sont publiques.
-            </p>
-          </div>
-          <Link href="/methodologie" className="link">Lire la méthodologie</Link>
-        </div>
-      </section>
     </>
   );
 }

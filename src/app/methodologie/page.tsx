@@ -10,6 +10,7 @@ export const metadata: Metadata = {
 };
 
 const pct = (n: number) => `${Math.round(n * 100)} %`;
+const num = (n: number) => n.toLocaleString("fr-FR");
 
 export default function MethodologyPage() {
   const a = ASSUMPTIONS;
@@ -25,16 +26,16 @@ export default function MethodologyPage() {
       </p>
       <h2>Hypothèses de calcul</h2>
       <ul>
-        <li>Transport aérien : vol aller-retour en classe économique par voyageur (x{a.flightMultiplier.confort} en confort).</li>
-        <li>Hébergement : une chambre double pour deux voyageurs, nombre de nuits = jours − 1.</li>
+        <li>Transport aérien : vol aller-retour en classe économique par voyageur (×{num(a.flightMultiplier.confort)} en confort).</li>
+        <li>Hébergement : une chambre double pour deux voyageurs, avec une nuit de moins que le nombre de jours.</li>
         <li>Restauration : coût journalier par personne selon le niveau de confort.</li>
         <li>
-          Transport local, activités et excursions : coût de référence ajusté selon le confort (x{a.onSiteMultiplier.economique} en
-          économique, x{a.onSiteMultiplier.confort} en confort).
+          Transport local, activités et excursions : coût de référence ajusté selon le confort (×{num(a.onSiteMultiplier.economique)} en
+          économique, ×{num(a.onSiteMultiplier.confort)} en confort).
         </li>
         <li>Excursions : une excursion à la journée tous les {a.daysPerExcursion} jours.</li>
         <li>
-          Assurance voyage : {a.insurancePerPersonPerDay.economique} à {a.insurancePerPersonPerDay.confort} € par jour et par
+          Assurance voyage : {num(a.insurancePerPersonPerDay.economique)} à {num(a.insurancePerPersonPerDay.confort)} € par jour et par
           personne.
         </li>
         <li>Formalités : visa, taxes d&apos;entrée et documents, par voyageur.</li>
@@ -47,7 +48,7 @@ export default function MethodologyPage() {
         <strong>serrée</strong> entre {pct(TIGHT_THRESHOLD)} et 100 %, et en <strong>dépassement</strong> au-delà.
       </p>
       <h2>Sources automatiques</h2>
-      <p>Les coûts sont mis à jour automatiquement chaque mois, sans saisie manuelle :</p>
+      <p>Ces coûts sont mis à jour automatiquement chaque mois, sans saisie manuelle.</p>
       <ul>
         <li>
           <strong>Hébergement</strong> : prix par nuit des annonces actives publiées par{" "}
@@ -75,8 +76,8 @@ export default function MethodologyPage() {
       <h2>Sources et fiabilité</h2>
       <p>
         Chaque coût de référence possède une source, une période de validité, une date de mise à jour et un niveau de
-        fiabilité : <strong>bonne</strong> avec au moins 5 relevés de moins de 3 mois, <strong>moyenne</strong> avec au moins
-        2 relevés de moins de 6 mois, <strong>faible</strong> sinon. Une estimation affiche le niveau le plus faible et la date la plus ancienne des données utilisées. Les tarifs
+        fiabilité. Ce niveau est <strong>bon</strong> avec au moins 5 relevés de moins de 3 mois, <strong>moyen</strong> avec
+        au moins 2 relevés de moins de 6 mois, et <strong>faible</strong> sinon. Une estimation affiche le niveau le plus faible et la date la plus ancienne des données utilisées. Les tarifs
         aériens, très volatils, sont considérés comme peu fiables tant qu&apos;ils ne proviennent pas d&apos;une source tarifaire en
         temps réel.
       </p>
