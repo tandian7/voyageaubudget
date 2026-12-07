@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default async function SearchPage() {
   const destinations = await destinationRepository.list();
   return (
-    <Suspense fallback={<p className="text-stone-500">Calcul des destinations…</p>}>
+    <Suspense fallback={<p className="shell pt-16 text-muted">Calcul des destinations…</p>}>
       <SearchResults destinations={destinations} />
     </Suspense>
   );

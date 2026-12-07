@@ -2,41 +2,52 @@ import Link from "next/link";
 import { formatEuros } from "@/domain/format";
 import type { SearchCriteria, SearchResult } from "@/domain/search";
 import { toTripQuery } from "@/lib/trip-query";
+import { DestinationVisual } from "./brand/DestinationVisual";
+import { ArrowIcon, SunIcon } from "./brand/Icons";
 import { EstimateNotice } from "./EstimateNotice";
 import { FeasibilityBadge } from "./FeasibilityBadge";
 
-export function ResultCard({ result, criteria }: { result: SearchResult; criteria: SearchCriteria }) {
+export function ResultCard({ result, criteria, highlight = false }: { result: SearchResult; criteria: SearchCriteria; highlight?: boolean }) {
   const { destination, estimate, feasibility, remaining, inSeason } = result;
+  const href = `/destination/${destination.slug}?${toTripQuery(criteria)}`;
   return (
-    <li className="flex flex-col gap-3 rounded-xl bg-white p-4 shadow-sm ring-1 ring-stone-200 sm:flex-row sm:items-center sm:justify-between">
-      <div>
-        <div className="flex flex-wrap items-center gap-2">
-          <h3 className="text-lg font-semibold">{destination.name}</h3>
-          <FeasibilityBadge feasibility={feasibility} />
-          {inSeason !== undefined && (
-            <span className={`text-xs ${inSeason ? "text-brand-600" : "text-stone-500"}`}>
-              {inSeason ? "Bonne saison" : "Hors meilleure saison"}
-            </span>
-          )}
-        </div>
-        <p className="text-sm text-stone-500">
-          {destination.region} · {destination.flightDurationHours} h de vol · {formatEuros(estimate.perPerson)} / pers.
-        </p>
-        <EstimateNotice estimate={estimate} />
+    <li className={`card group relative grid overflow-hidden sm:grid-cols-[11rem_1fr] ${highlight ? "ring-2 ring-coral" : ""}`}>
+      <div className="relative aspect-[16/7] overflow-hidden sm:aspect-auto">
+        <DestinationVisual destination={destination} className="absolute inset-0 size-full transition duration-700 group-hover:scale-105" />
       </div>
-      <div className="flex items-center gap-4 sm:text-right">
-        <div>
-          <p className="text-xl font-bold">{formatEuros(estimate.total)}</p>
-          <p className={`text-xs ${remaining >= 0 ? "text-stone-500" : "text-rose-600"}`}>
-            {remaining >= 0 ? `${formatEuros(remaining)} de marge` : `${formatEuros(-remaining)} au-dessus`}
+      <div className="flex flex-col gap-4 p-5 sm:flex-row sm:items-center sm:justify-between">
+        <div className="space-y-1.5">
+          <div className="flex flex-wrap items-center gap-2">
+            <h3 className="text-[1.75rem] leading-tight">
+              <Link href={href} className="after:absolute after:inset-0 focus-visible:outline-none">
+                {destination.name}
+              </Link>
+            </h3>
+            <FeasibilityBadge feasibility={feasibility} />
+            {inSeason !== undefined && (
+              <span className={`inline-flex items-center gap-1 text-xs font-semibold ${inSeason ? "text-forest" : "text-muted"}`}>
+                {inSeason && <SunIcon className="size-3.5 text-coral-ink" />}
+                {inSeason ? "Bonne saison" : "Hors meilleure saison"}
+              </span>
+            )}
+          </div>
+          <p className="text-sm text-muted">
+            {destination.region} · {destination.flightDurationHours.toLocaleString("fr-FR")} h de vol ·{" "}
+            <span className="font-semibold text-ink">{formatEuros(estimate.perPerson)}</span> / pers.
           </p>
+          <EstimateNotice estimate={estimate} />
         </div>
-        <Link
-          href={`/destination/${destination.slug}?${toTripQuery(criteria)}`}
-          className="rounded-lg border border-brand-500 px-3 py-1.5 text-sm font-semibold text-brand-700 hover:bg-brand-50"
-        >
-          Détail
-        </Link>
+        <div className="flex items-end justify-between gap-5 sm:flex-col sm:items-end sm:text-right">
+          <div>
+            <p className="figure text-3xl text-forest">{formatEuros(estimate.total)}</p>
+            <p className={`text-xs font-semibold ${remaining >= 0 ? "text-muted" : "text-coral-deep"}`}>
+              {remaining >= 0 ? `${formatEuros(remaining)} de marge` : `${formatEuros(-remaining)} au-dessus`}
+            </p>
+          </div>
+          <span aria-hidden className="inline-flex items-center gap-1.5 text-sm font-bold text-coral-ink transition group-hover:gap-2.5">
+            Détail <ArrowIcon className="size-4" />
+          </span>
+        </div>
       </div>
     </li>
   );
