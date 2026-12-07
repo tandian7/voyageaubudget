@@ -66,7 +66,7 @@ export default async function HomePage() {
             <Stamp className="absolute -bottom-6 -left-4 size-32 rotate-[-8deg] sm:-left-8 sm:size-36">
               <span className="text-[0.65rem] font-sans font-bold tracking-[0.2em] uppercase">{hero.d.name}</span>
               <span className="figure font-display text-2xl font-normal sm:text-3xl">{formatEuros(hero.est.total)}</span>
-              <span className="text-xs">7 jours · solo</span>
+              <span className="text-xs">7 jours en solo</span>
             </Stamp>
             <figcaption className="annotation absolute -top-2 right-0 max-w-[11rem] rotate-[4deg] text-right text-base leading-snug sm:-right-4">
               vol, logement, repas &amp; activités compris

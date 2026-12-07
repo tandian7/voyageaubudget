@@ -38,7 +38,7 @@ export function DestinationCard({
           <div className="text-right">
             <p className="text-[0.65rem] font-bold tracking-wider text-muted uppercase">Budget estimé</p>
             <p className={`figure text-forest ${feature ? "text-3xl" : "text-2xl"}`}>{formatEuros(estimate.total)}</p>
-            <p className="text-xs text-muted">7 j · solo</p>
+            <p className="text-xs text-muted">7 jours en solo</p>
           </div>
         </div>
         <ul className="mt-auto flex flex-wrap gap-x-4 gap-y-1.5 border-t border-line pt-4 text-xs font-semibold text-ink/80">

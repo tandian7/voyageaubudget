@@ -45,8 +45,6 @@ export default async function InspirationsPage() {
 
       <section className="shell mt-24 space-y-8">
         <SectionHeading
-          num="01"
-          eyebrow="Guides par budget"
           title="Où partir avec…"
           intro={`Chaque guide suppose ${BUDGET_PAGE_TRIP.days} jours au départ de Paris, en confort économique.`}
         />
@@ -64,7 +62,7 @@ export default async function InspirationsPage() {
       </section>
 
       <section className="shell mt-24 space-y-8">
-        <SectionHeading num="02" eyebrow="Mois par mois" title="Où partir selon la saison" intro="Les destinations dont c'est l'une des meilleures périodes." />
+        <SectionHeading title="Où partir selon la saison" intro="Les destinations dont c'est l'une des meilleures périodes." />
         <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {MONTHS.map((month, i) => {
             const list = destinations.filter((d) => d.bestMonths.includes(i + 1));

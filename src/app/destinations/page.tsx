@@ -43,7 +43,6 @@ export default async function DestinationsPage() {
 
       <section id="comparer" className="shell mt-24 space-y-8">
         <SectionHeading
-          eyebrow="Comparateur"
           title="Toutes les destinations, côte à côte"
           intro="Chaque ligne repose sur les mêmes hypothèses, 7 jours en solo et en confort standard, au départ de Paris."
         />
