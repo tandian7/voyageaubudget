@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BudgetIdeaCard } from "@/components/BudgetIdeaCard";
-import { ArrowIcon } from "@/components/brand/Icons";
 import { PageHeader, SectionHeading } from "@/components/ui/Editorial";
 import { destinationRepository } from "@/data/repository";
 import { budgetInspiration } from "@/domain/editorial";
@@ -79,8 +78,8 @@ export default async function InspirationsPage() {
                     </li>
                   ))}
                 </ul>
-                <Link href={`/recherche/?${toTripQuery({ ...DEFAULT_CRITERIA, month: i + 1 })}`} className="mt-auto inline-flex items-center gap-1.5 pt-1 text-sm font-bold text-coral-ink transition-all hover:gap-2.5">
-                  Chercher pour {month} <ArrowIcon className="size-4" />
+                <Link href={`/recherche/?${toTripQuery({ ...DEFAULT_CRITERIA, month: i + 1 })}`} className="mt-auto inline-flex items-center gap-1.5 pt-1 text-sm font-bold text-coral-ink underline-offset-4 hover:underline">
+                  Chercher pour {month}
                 </Link>
               </li>
             );

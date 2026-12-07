@@ -2,7 +2,6 @@ import Link from "next/link";
 import { destinationsInSeason, SEASONS } from "@/domain/editorial";
 import type { Destination } from "@/domain/types";
 import { DEFAULT_CRITERIA, MONTHS, toTripQuery } from "@/lib/trip-query";
-import { ArrowIcon } from "./brand/Icons";
 
 const SEASON_ACCENT = {
   printemps: "bg-sage",
@@ -38,8 +37,8 @@ export function SeasonGrid({ destinations }: { destinations: Destination[] }) {
                   </li>
                 ))}
               </ul>
-              <Link href={`/recherche/?${toTripQuery({ ...DEFAULT_CRITERIA, month: pivot })}`} className="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-coral-ink transition-all hover:gap-2.5">
-                Partir en {MONTHS[pivot - 1]} <ArrowIcon className="size-4" />
+              <Link href={`/recherche/?${toTripQuery({ ...DEFAULT_CRITERIA, month: pivot })}`} className="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-coral-ink underline-offset-4 hover:underline">
+                Partir en {MONTHS[pivot - 1]}
               </Link>
             </li>
           );

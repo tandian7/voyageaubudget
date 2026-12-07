@@ -3,7 +3,7 @@ import { formatEuros } from "@/domain/format";
 import type { SearchCriteria, SearchResult } from "@/domain/search";
 import { toTripQuery } from "@/lib/trip-query";
 import { DestinationVisual } from "./brand/DestinationVisual";
-import { ArrowIcon, SunIcon } from "./brand/Icons";
+import { SunIcon } from "./brand/Icons";
 import { EstimateNotice } from "./EstimateNotice";
 import { FeasibilityBadge } from "./FeasibilityBadge";
 
@@ -44,8 +44,8 @@ export function ResultCard({ result, criteria, highlight = false }: { result: Se
               {remaining >= 0 ? `${formatEuros(remaining)} de marge` : `${formatEuros(-remaining)} au-dessus`}
             </p>
           </div>
-          <span aria-hidden className="inline-flex items-center gap-1.5 text-sm font-bold text-coral-ink transition group-hover:gap-2.5">
-            Détail <ArrowIcon className="size-4" />
+          <span aria-hidden className="inline-flex items-center gap-1.5 text-sm font-bold text-coral-ink underline-offset-4 group-hover:underline">
+            Détail
           </span>
         </div>
       </div>

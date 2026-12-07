@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { DestinationVisual } from "@/components/brand/DestinationVisual";
-import { ArrowIcon, CalendarIcon, ClockIcon, CoinIcon, PlaneIcon } from "@/components/brand/Icons";
+import { CalendarIcon, ClockIcon, CoinIcon, PlaneIcon } from "@/components/brand/Icons";
 import { BudgetCalculator } from "@/components/BudgetCalculator";
 import { CalculatorFromUrl } from "@/components/CalculatorFromUrl";
 import { EstimateNotice } from "@/components/EstimateNotice";
@@ -158,7 +158,6 @@ export default async function DestinationPage({ params }: Props) {
                       <span className="block font-display text-lg leading-tight text-forest">{d.name}</span>
                       <span className="text-xs text-muted">{d.region}</span>
                     </span>
-                    <ArrowIcon className="size-4 text-coral-ink transition group-hover:translate-x-1" />
                   </Link>
                 </li>
               ))}

@@ -1,7 +1,6 @@
 import type { SearchCriteria } from "@/domain/search";
 import { BASE_PATH } from "@/lib/site";
 import { COMFORTS, DEFAULT_CRITERIA, LIMITS, MONTHS, ORIGINS, TRIP_TYPES } from "@/lib/trip-query";
-import { ArrowIcon } from "./brand/Icons";
 
 export interface DestinationOption {
   slug: string;
@@ -89,7 +88,6 @@ export function SearchForm({
         </details>
         <button type="submit" className="btn-primary px-6 py-3.5 text-base sm:shrink-0">
           Trouver mes destinations
-          <ArrowIcon className="size-4" />
         </button>
       </div>
     </form>
