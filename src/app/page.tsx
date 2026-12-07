@@ -36,10 +36,6 @@ export default async function HomePage() {
       <section className="shell pt-10 sm:pt-14 lg:pt-20">
         <div className="grid items-center gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
           <div className="rise space-y-7">
-            <p className="eyebrow">
-              <span aria-hidden className="h-px w-8 bg-ink/25" />
-              Magazine & outil de budget voyage
-            </p>
             <h1 className="text-[3.25rem] leading-[0.95] sm:text-7xl lg:text-[5.5rem]">
               Le voyage qui correspond à <em className="brush text-coral-ink">votre budget.</em>
             </h1>
@@ -89,8 +85,6 @@ export default async function HomePage() {
       {/* ——— Destinations ——— */}
       <section id="destinations" className="shell mt-28 space-y-10">
         <SectionHeading
-          num="01"
-          eyebrow="Destinations à la une"
           title={<>Partir loin, ou tout près. <span className="text-coral-ink">Toujours au juste prix.</span></>}
           intro="Budget estimé pour une semaine en solo, confort standard, au départ de Paris."
           action={<Link href="/destinations" className="btn-ghost">Les {destinations.length} destinations <ArrowIcon className="size-4" /></Link>}
@@ -107,8 +101,6 @@ export default async function HomePage() {
       {/* ——— Inspirations ——— */}
       <section id="inspirations" className="shell mt-28 space-y-10">
         <SectionHeading
-          num="02"
-          eyebrow="Inspirations"
           title="Où partir avec…"
           intro="Des idées calculées à partir de nos estimations : départ de Paris, en solo, confort économique."
           action={<Link href="/inspirations" className="btn-ghost">Toutes les idées <ArrowIcon className="size-4" /></Link>}
@@ -127,9 +119,7 @@ export default async function HomePage() {
       <section id="outils" className="mt-28 bg-forest py-20 text-sage sm:py-24">
         <div className="shell space-y-12">
           <SectionHeading
-            num="03"
             tone="dark"
-            eyebrow="Outils"
             title={<>Vos comptes de voyage, <span className="text-coral-soft">sans tableur.</span></>}
             intro="Des outils simples, gratuits et sans inscription pour préparer votre budget avant de réserver."
           />
