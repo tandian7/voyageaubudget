@@ -19,7 +19,7 @@ const sans = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(`${SITE_URL}/`),
   title: { default: `${SITE_NAME} : où partir selon votre budget`, template: `%s | ${SITE_NAME}` },
-  description: `${SITE_TAGLINE} Estimation détaillée du coût de votre voyage : vol, hébergement, repas, activités.`,
+  description: `${SITE_TAGLINE} Estimez le coût de votre voyage poste par poste, du vol aux activités.`,
   openGraph: { siteName: SITE_NAME, locale: "fr_FR", type: "website" },
 };
 

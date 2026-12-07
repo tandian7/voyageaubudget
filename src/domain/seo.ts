@@ -59,7 +59,7 @@ export function buildBudgetPage(destinations: Destination[], params: BudgetPageP
     h1,
     description: results.length
       ? `${results.length} destination${results.length > 1 ? "s" : ""} possible${results.length > 1 ? "s" : ""} pour ${BUDGET_PAGE_TRIP.days} jours avec ${formatEuros(params.budget)}${who} : ${names}. Budget détaillé vol, hébergement, repas et activités.`
-      : `Aucune destination ne tient dans ${formatEuros(params.budget)}${who} pour ${BUDGET_PAGE_TRIP.days} jours : découvrez la plus proche et comment ajuster votre budget.`,
+      : `Aucune destination ne tient dans ${formatEuros(params.budget)}${who} pour ${BUDGET_PAGE_TRIP.days} jours. Découvrez la plus proche et comment ajuster votre budget.`,
     criteria,
     results,
     closest: results.length ? undefined : all[0],

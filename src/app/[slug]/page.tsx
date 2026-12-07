@@ -47,8 +47,8 @@ export default async function BudgetLandingPage({ params }: Props) {
           <p>
             Pour {BUDGET_PAGE_TRIP.days} jours au départ de Paris en confort économique
             {p.travellers === 2 ? ", à deux (une chambre double partagée)" : ", en solo"}, voici les destinations dont le
-            budget estimé — vol, hébergement, repas, transports, activités et marge pour imprévus — tient dans{" "}
-            {formatEuros(p.budget)}.
+            budget estimé tient dans {formatEuros(p.budget)}. Il comprend le vol, l&apos;hébergement, les repas, les
+            transports, les activités et une marge pour imprévus.
           </p>
         }
       >
@@ -84,7 +84,7 @@ export default async function BudgetLandingPage({ params }: Props) {
             Lancez une recherche personnalisée <ArrowIcon className="size-4" />
           </Link>
         </div>
-        <p className="-mt-4 text-sm text-muted">Durée, ville de départ, confort, période : tout est ajustable.</p>
+        <p className="-mt-4 text-sm text-muted">Vous pouvez modifier la durée, la ville de départ, le confort et la période.</p>
 
         <nav aria-labelledby="autres-budgets" className="space-y-3 pt-6">
           <h2 id="autres-budgets" className="text-3xl">Autres budgets</h2>

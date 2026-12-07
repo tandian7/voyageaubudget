@@ -30,7 +30,7 @@ export default async function InspirationsPage() {
       <PageHeader
         eyebrow={<><Link href="/" className="hover:text-forest">Accueil</Link> <span aria-hidden>/</span> Inspirations</>}
         title={<>Et si on partait <em className="brush text-coral-ink">avec ça ?</em></>}
-        intro="Commencez par votre budget ou par le mois de départ : nous calculons les destinations qui s'y prêtent."
+        intro="Partez de votre budget ou du mois de départ, nous calculons les destinations qui s'y prêtent."
       />
 
       <section className="shell space-y-8">
