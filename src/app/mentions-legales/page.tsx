@@ -29,8 +29,8 @@ export default function LegalNoticePage() {
 
       <h2>Hébergeur</h2>
       <p>
-        GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis —{" "}
-        <a href="https://support.github.com/contact">support.github.com/contact</a>.
+        GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis (contact :{" "}
+        <a href="https://support.github.com/contact">support.github.com/contact</a>).
       </p>
 
       <h2>Nature des informations</h2>
@@ -38,7 +38,7 @@ export default function LegalNoticePage() {
         Les budgets affichés sont des <strong>estimations indicatives</strong> établies à partir d&apos;hypothèses décrites
         dans la <Link href="/methodologie">méthodologie</Link>. Ils ne constituent ni une
         offre, ni un devis, ni un tarif réservable. Les prix réels varient selon les dates, la disponibilité et les
-        prestataires. Les informations sur les formalités d&apos;entrée sont données à titre indicatif : vérifiez-les sur
+        prestataires. Les informations sur les formalités d&apos;entrée sont données à titre indicatif. Vérifiez-les sur
         le site France Diplomatie avant tout départ.
       </p>
 

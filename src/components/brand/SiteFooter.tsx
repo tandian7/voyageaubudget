@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { BUDGET_PAGE_AMOUNTS, budgetPageSlug } from "@/domain/seo";
 import { formatEuros } from "@/domain/format";
-import { KOFI_URL, SITE_NAME, SITE_SIGNATURE } from "@/lib/site";
+import { SITE_NAME, SITE_SIGNATURE } from "@/lib/site";
 import { Logo } from "./Logo";
 
 export function SiteFooter() {
@@ -14,11 +14,6 @@ export function SiteFooter() {
             <Logo tone="cream" />
           </Link>
           <p className="max-w-sm font-display text-4xl leading-[1.05] text-cream sm:text-5xl">{SITE_SIGNATURE}</p>
-          {KOFI_URL && (
-            <a href={KOFI_URL} target="_blank" rel="noopener noreferrer" className="btn-primary">
-              <span aria-hidden>☕</span> Soutenir sur Ko-fi
-            </a>
-          )}
         </div>
 
         <nav aria-label="Explorer" className="space-y-3 text-sm">

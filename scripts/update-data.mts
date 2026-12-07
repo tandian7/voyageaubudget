@@ -98,7 +98,7 @@ try {
       const tiers = Object.fromEntries(
         COMFORTS.map((c) => {
           const { kind, percentile, label } = AIRBNB_TIERS[c];
-          const source = `${INSIDE_AIRBNB_SOURCE} — ${city.label}, ${prices[kind].length} ${label}`;
+          const source = `${INSIDE_AIRBNB_SOURCE}, ${city.label}, ${prices[kind].length} ${label}`;
           return [c, summarize(prices[kind], source, percentile)];
         }),
       ) as Record<Comfort, Estimate>;

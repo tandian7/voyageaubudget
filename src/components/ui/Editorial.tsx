@@ -10,7 +10,7 @@ export function SectionHeading({
   as: Tag = "h2",
 }: {
   num?: string;
-  eyebrow: string;
+  eyebrow?: string;
   title: React.ReactNode;
   intro?: React.ReactNode;
   action?: React.ReactNode;
@@ -21,11 +21,13 @@ export function SectionHeading({
   return (
     <div className="grid gap-6 md:grid-cols-[1fr_auto] md:items-end">
       <div className="max-w-3xl space-y-4">
-        <p className={`eyebrow ${dark ? "text-sage/80" : ""}`}>
-          {num && <span className={`eyebrow-num ${dark ? "text-coral-soft" : ""}`}>{num}</span>}
-          {num && <span aria-hidden className={`h-px w-8 ${dark ? "bg-sage/40" : "bg-ink/25"}`} />}
-          {eyebrow}
-        </p>
+        {(num || eyebrow) && (
+          <p className={`eyebrow ${dark ? "text-sage/80" : ""}`}>
+            {num && <span className={`eyebrow-num ${dark ? "text-coral-soft" : ""}`}>{num}</span>}
+            {num && <span aria-hidden className={`h-px w-8 ${dark ? "bg-sage/40" : "bg-ink/25"}`} />}
+            {eyebrow}
+          </p>
+        )}
         <Tag className={`text-4xl leading-[1.02] sm:text-5xl ${dark ? "text-cream" : ""}`}>{title}</Tag>
         {intro && <div className={`max-w-2xl text-lg ${dark ? "text-sage" : "text-muted"}`}>{intro}</div>}
       </div>

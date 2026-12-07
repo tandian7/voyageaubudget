@@ -42,12 +42,12 @@ export function BudgetIdeaCard({ idea, tone = "paper" }: { idea: BudgetInspirati
       ) : (
         closest && (
           <p className="mt-5 border-y border-ink/10 py-3 text-sm leading-relaxed">
-            Aucun séjour avec vol ne tient encore dans ce budget. Le plus proche :{" "}
+            Aucun séjour avec vol ne tient dans ce budget pour l&apos;instant. Le plus proche est{" "}
             <Link href={`/destination/${closest.destination.slug}?${toTripQuery(criteria)}`} className="link">
               {closest.destination.name}
             </Link>{" "}
             à <span className="figure">{formatEuros(closest.estimate.total)}</span> pour {criteria.days} jours.
-            <span className="annotation mt-1 block text-base">Astuce : ajustez la durée ou le confort.</span>
+            <span className="annotation mt-1 block text-base">Essayez un séjour plus court ou un confort plus simple.</span>
           </p>
         )
       )}

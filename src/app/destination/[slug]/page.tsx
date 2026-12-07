@@ -50,7 +50,7 @@ export default async function DestinationPage({ params }: Props) {
 
   return (
     <article>
-      {/* ——— En-tête éditorial ——— */}
+      {/* En-tête éditorial */}
       <header className="shell grid items-center gap-10 pt-10 sm:pt-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
         <div className="rise space-y-6">
           <p className="eyebrow">
@@ -74,21 +74,21 @@ export default async function DestinationPage({ params }: Props) {
         </div>
       </header>
 
-      {/* ——— Calculateur ——— */}
+      {/* Calculateur */}
       <section id="calculateur" className="shell mt-20 scroll-mt-24 space-y-8">
-        <SectionHeading num="01" eyebrow="Calculateur" title="Calculez votre budget" intro="Ajustez la durée, le nombre de voyageurs, la ville de départ et le confort : tout se recalcule instantanément." />
+        <SectionHeading num="01" eyebrow="Calculateur" title="Calculez votre budget" intro="Changez la durée, le nombre de voyageurs, la ville de départ ou le confort. Le total se recalcule aussitôt." />
         <Suspense fallback={<BudgetCalculator destination={destination} initial={{ origin, days, travellers, comfort }} />}>
           <CalculatorFromUrl destination={destination} />
         </Suspense>
       </section>
 
-      {/* ——— Guide pratique ——— */}
+      {/* Guide pratique */}
       <section className="shell mt-20 space-y-8">
-        <SectionHeading num="02" eyebrow="Le guide" title={<>Bien préparer son voyage : <span className="text-coral-ink">{destination.name}</span></>} />
+        <SectionHeading num="02" eyebrow="Le guide" title="Ce qu'il faut savoir avant de partir" />
         <div className="grid gap-5 lg:grid-cols-12">
           <InfoCard title="Coûts de référence" className="bg-sage ring-0 lg:col-span-7">
             <p className="mb-4 font-semibold text-forest">
-              Budget moyen : ~{formatEuros(reference.perDay)} / jour en solo (vol compris, 7 jours, confort standard)
+              Comptez environ {formatEuros(reference.perDay)} par jour en solo, vol compris, sur une base de 7 jours en confort standard.
             </p>
             <ul className="divide-y divide-ink/10">
               <CostRow label="Vol A/R depuis Paris" value={`~${formatEuros(c.flight.paris.value)} / pers.`} />

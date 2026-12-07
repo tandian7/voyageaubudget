@@ -24,9 +24,6 @@ export const CoinIcon = (p: IconProps) => (
 export const ArrowIcon = (p: IconProps) => (
   <Icon {...p}><path d="M5 12h14M13 6l6 6-6 6" /></Icon>
 );
-export const CupIcon = (p: IconProps) => (
-  <Icon {...p}><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM16 10h1.5a2.5 2.5 0 0 1 0 5H16M8 3.5c0 1 1 1.5 1 2.5M12 3.5c0 1 1 1.5 1 2.5" /></Icon>
-);
 export const CalculatorIcon = (p: IconProps) => (
   <Icon {...p}><rect x="5" y="3" width="14" height="18" rx="3" /><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01" /></Icon>
 );

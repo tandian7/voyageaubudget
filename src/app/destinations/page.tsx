@@ -11,7 +11,7 @@ import { MONTHS, REFERENCE_TRIP } from "@/lib/trip-query";
 
 export const metadata: Metadata = {
   title: "Toutes les destinations et leur budget",
-  description: "Budget estimé d'une semaine pour chaque destination au départ de Paris : vol, hébergement, repas et activités.",
+  description: "Budget estimé d'une semaine pour chaque destination au départ de Paris, avec le vol, l'hébergement, les repas et les activités.",
   alternates: { canonical: "destinations/" },
 };
 
@@ -45,7 +45,7 @@ export default async function DestinationsPage() {
         <SectionHeading
           eyebrow="Comparateur"
           title="Toutes les destinations, côte à côte"
-          intro="Mêmes hypothèses pour chaque ligne : 7 jours, solo, confort standard, départ de Paris."
+          intro="Chaque ligne repose sur les mêmes hypothèses, 7 jours en solo et en confort standard, au départ de Paris."
         />
         <div className="card overflow-x-auto">
           <table className="w-full min-w-[42rem] text-sm">

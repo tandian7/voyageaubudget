@@ -32,14 +32,10 @@ export default async function HomePage() {
 
   return (
     <>
-      {/* ——— Hero ——— */}
+      {/* Hero */}
       <section className="shell pt-10 sm:pt-14 lg:pt-20">
         <div className="grid items-center gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
           <div className="rise space-y-7">
-            <p className="eyebrow">
-              <span aria-hidden className="h-px w-8 bg-ink/25" />
-              Magazine & outil de budget voyage
-            </p>
             <h1 className="text-[3.25rem] leading-[0.95] sm:text-7xl lg:text-[5.5rem]">
               Le voyage qui correspond à <em className="brush text-coral-ink">votre budget.</em>
             </h1>
@@ -86,11 +82,9 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* ——— Destinations ——— */}
+      {/* Destinations */}
       <section id="destinations" className="shell mt-28 space-y-10">
         <SectionHeading
-          num="01"
-          eyebrow="Destinations à la une"
           title={<>Partir loin, ou tout près. <span className="text-coral-ink">Toujours au juste prix.</span></>}
           intro="Budget estimé pour une semaine en solo, confort standard, au départ de Paris."
           action={<Link href="/destinations" className="btn-ghost">Les {destinations.length} destinations <ArrowIcon className="size-4" /></Link>}
@@ -104,13 +98,11 @@ export default async function HomePage() {
         </ul>
       </section>
 
-      {/* ——— Inspirations ——— */}
+      {/* Inspirations */}
       <section id="inspirations" className="shell mt-28 space-y-10">
         <SectionHeading
-          num="02"
-          eyebrow="Inspirations"
           title="Où partir avec…"
-          intro="Des idées calculées à partir de nos estimations : départ de Paris, en solo, confort économique."
+          intro="Des idées calculées à partir de nos estimations, pour un départ de Paris en solo et en confort économique."
           action={<Link href="/inspirations" className="btn-ghost">Toutes les idées <ArrowIcon className="size-4" /></Link>}
         />
         <ul className="grid gap-5 md:grid-cols-3">
@@ -123,13 +115,11 @@ export default async function HomePage() {
         <SeasonGrid destinations={destinations} />
       </section>
 
-      {/* ——— Outils ——— */}
+      {/* Outils */}
       <section id="outils" className="mt-28 bg-forest py-20 text-sage sm:py-24">
         <div className="shell space-y-12">
           <SectionHeading
-            num="03"
             tone="dark"
-            eyebrow="Outils"
             title={<>Vos comptes de voyage, <span className="text-coral-soft">sans tableur.</span></>}
             intro="Des outils simples, gratuits et sans inscription pour préparer votre budget avant de réserver."
           />
@@ -137,28 +127,28 @@ export default async function HomePage() {
             <ToolCard
               icon={<CompassIcon className="size-6" />}
               title="Recherche par budget"
-              text="Indiquez votre budget : nous classons les destinations qui le respectent."
+              text="Indiquez votre budget et nous classons les destinations qui le respectent."
               href="/#recherche"
               cta="Lancer une recherche"
             />
             <ToolCard
               icon={<CalculatorIcon className="size-6" />}
               title="Calculateur de séjour"
-              text="Durée, voyageurs, ville de départ, confort : l'estimation se met à jour en direct."
+              text="Changez la durée, le nombre de voyageurs, la ville de départ ou le confort, l'estimation suit en direct."
               href={`/destination/${hero.d.slug}#calculateur`}
               cta={`Essayer avec ${hero.d.name}`}
             />
             <ToolCard
               icon={<PieIcon className="size-6" />}
               title="Répartition des dépenses"
-              text={`Vol, hébergement, repas, assurance, imprévus : ${lineCount} postes détaillés, avant et pendant le séjour.`}
+              text={`Vol, hébergement, repas, assurance, imprévus. Les ${lineCount} postes sont détaillés, avant le départ et sur place.`}
               href={`/destination/${hero.d.slug}#calculateur`}
               cta="Voir un exemple"
             />
             <ToolCard
               icon={<CompareIcon className="size-6" />}
               title="Comparaison des destinations"
-              text="Toutes les destinations côte à côte : budget total, coût par jour, temps de vol."
+              text="Toutes les destinations côte à côte, avec le budget total, le coût par jour et le temps de vol."
               href="/destinations#comparer"
               cta="Comparer"
             />
@@ -166,7 +156,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* ——— Transparence ——— */}
+      {/* Transparence */}
       <section className="shell mt-24">
         <div className="grid gap-8 border-y border-line py-12 md:grid-cols-[auto_1fr_auto] md:items-center">
           <p className="font-display text-6xl leading-none text-coral-ink" aria-hidden>“</p>

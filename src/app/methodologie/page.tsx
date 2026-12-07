@@ -5,7 +5,7 @@ import { TIGHT_THRESHOLD } from "@/domain/search";
 
 export const metadata: Metadata = {
   title: "Méthodologie des estimations",
-  description: "Comment VoyageAuBudget calcule le coût d'un voyage : hypothèses, sources et niveau de fiabilité.",
+  description: "Comment VoyageAuBudget calcule le coût d'un voyage, avec ses hypothèses, ses sources et leur niveau de fiabilité.",
   alternates: { canonical: "methodologie/" },
 };
 
@@ -20,7 +20,7 @@ export default function MethodologyPage() {
         <div className="prose-editorial">
       <p>
         Nos montants sont des <strong>estimations indicatives</strong> construites à partir de coûts de référence par
-        destination. Ce ne sont pas des tarifs disponibles à la réservation : les prix réels des vols et hébergements varient
+        destination. Ce ne sont pas des tarifs disponibles à la réservation. Les prix réels des vols et hébergements varient
         selon la date, la demande et le délai de réservation.
       </p>
       <h2>Hypothèses de calcul</h2>
@@ -52,8 +52,8 @@ export default function MethodologyPage() {
         <li>
           <strong>Hébergement</strong> : prix par nuit des annonces actives publiées par{" "}
           <a href="https://insideairbnb.com">Inside Airbnb</a> (licence CC BY 4.0) pour
-          Lisbonne, Séville, Rome, Athènes, Istanbul, Bangkok, Tokyo et Mexico. Économique : médiane des chambres privées ;
-          standard : quart le moins cher des logements entiers ; confort : médiane des logements entiers. Les prix relevés
+          Lisbonne, Séville, Rome, Athènes, Istanbul, Bangkok, Tokyo et Mexico. En économique, nous retenons la médiane des
+          chambres privées, en standard le quart le moins cher des logements entiers, en confort la médiane des logements entiers. Les prix relevés
           reflètent la saison de collecte.
         </li>
         <li>
@@ -67,7 +67,7 @@ export default function MethodologyPage() {
         </li>
         <li>
           <strong>Vols et formalités</strong> : estimations éditoriales en attendant le branchement d&apos;une source de prix
-          aériens ; formalités à vérifier sur France Diplomatie.
+          aériens. Les formalités sont à vérifier sur France Diplomatie.
         </li>
       </ul>
       <p>Si une source est indisponible, la dernière valeur connue est conservée avec sa date d&apos;origine.</p>
