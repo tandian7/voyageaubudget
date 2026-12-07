@@ -31,8 +31,8 @@ export function SearchResults({ destinations }: { destinations: Destination[] })
             <span className="brush">{formatEuros(criteria.budget)}</span>
           </h1>
           <p className="text-lg text-muted">
-            {criteria.days} jours · {criteria.travellers} voyageur{criteria.travellers > 1 ? "s" : ""} · départ de {ORIGINS[criteria.origin]}
-            {criteria.month ? ` · en ${MONTHS[criteria.month - 1]}` : ""}. Classées de la moins chère à la plus chère.
+            {criteria.days} jours, {criteria.travellers} voyageur{criteria.travellers > 1 ? "s" : ""}, départ de {ORIGINS[criteria.origin]}
+            {criteria.month ? ` en ${MONTHS[criteria.month - 1]}` : ""}. Classées de la moins chère à la plus chère.
           </p>
         </div>
         {/* key : réinitialise les valeurs par défaut du formulaire quand l'URL change */}

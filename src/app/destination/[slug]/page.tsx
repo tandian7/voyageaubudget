@@ -76,7 +76,7 @@ export default async function DestinationPage({ params }: Props) {
 
       {/* Calculateur */}
       <section id="calculateur" className="shell mt-20 scroll-mt-24 space-y-8">
-        <SectionHeading num="01" eyebrow="Calculateur" title="Calculez votre budget" intro="Changez la durée, le nombre de voyageurs, la ville de départ ou le confort. Le total se recalcule aussitôt." />
+        <SectionHeading title="Calculez votre budget" intro="Changez la durée, le nombre de voyageurs, la ville de départ ou le confort. Le total se recalcule aussitôt." />
         <Suspense fallback={<BudgetCalculator destination={destination} initial={{ origin, days, travellers, comfort }} />}>
           <CalculatorFromUrl destination={destination} />
         </Suspense>
@@ -84,7 +84,7 @@ export default async function DestinationPage({ params }: Props) {
 
       {/* Guide pratique */}
       <section className="shell mt-20 space-y-8">
-        <SectionHeading num="02" eyebrow="Le guide" title="Ce qu'il faut savoir avant de partir" />
+        <SectionHeading title="Ce qu'il faut savoir avant de partir" />
         <div className="grid gap-5 lg:grid-cols-12">
           <InfoCard title="Coûts de référence" className="bg-sage ring-0 lg:col-span-7">
             <p className="mb-4 font-semibold text-forest">
@@ -118,20 +118,20 @@ export default async function DestinationPage({ params }: Props) {
           </InfoCard>
 
           <InfoCard title="Incontournables" className="lg:col-span-5">
-            <ol className="space-y-2.5">
-              {destination.highlights.map((h, i) => (
-                <li key={h} className="flex items-baseline gap-3">
-                  <span className="font-display text-xl text-coral-ink">{String(i + 1).padStart(2, "0")}</span>
+            <ul className="space-y-2.5">
+              {destination.highlights.map((h) => (
+                <li key={h} className="flex items-center gap-3">
+                  <span aria-hidden className="size-2 shrink-0 rounded-full bg-coral" />
                   <span className="font-semibold">{h}</span>
                 </li>
               ))}
-            </ol>
+            </ul>
           </InfoCard>
 
           <InfoCard title="Formalités et infos pratiques" className="lg:col-span-7">
             <p>{destination.entryRequirements}</p>
             <p className="mt-3 font-semibold text-forest">
-              Monnaie : {destination.localCurrency} · Vol : ~{destination.flightDurationHours.toLocaleString("fr-FR")} h depuis Paris.
+              Monnaie : {destination.localCurrency}. Comptez environ {destination.flightDurationHours.toLocaleString("fr-FR")} h de vol depuis Paris.
             </p>
           </InfoCard>
 

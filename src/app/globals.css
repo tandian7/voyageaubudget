@@ -102,12 +102,9 @@
     @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
   }
 
-  /* Petit surtitre éditorial : « 01 Destinations » */
+  /* Petit surtitre (fil d'Ariane, libellés) */
   .eyebrow {
     @apply inline-flex items-center gap-2 text-xs font-semibold tracking-[0.18em] text-muted uppercase;
-  }
-  .eyebrow-num {
-    @apply text-sm font-semibold tracking-normal text-coral-ink tabular-nums normal-case;
   }
 
   /* Chiffres et prix : Inter Tight, chiffres tabulaires, hiérarchie marquée */

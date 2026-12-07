@@ -23,7 +23,7 @@ export function SourcesList({ destination }: { destination: Destination }) {
             <span>
               {e.source}
               <span className="text-muted">
-                {" "}· {new Date(e.updatedAt).toLocaleDateString("fr-FR")} · fiabilité {e.reliability}
+                {" "}(mise à jour le {new Date(e.updatedAt).toLocaleDateString("fr-FR")}, fiabilité {e.reliability})
               </span>
             </span>
           </li>

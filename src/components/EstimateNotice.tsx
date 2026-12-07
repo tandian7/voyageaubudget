@@ -4,8 +4,8 @@ import type { BudgetEstimate } from "@/domain/types";
 export function EstimateNotice({ estimate, className = "" }: { estimate: Pick<BudgetEstimate, "reliability" | "updatedAt">; className?: string }) {
   return (
     <p className={`mt-1 text-xs text-muted ${className}`}>
-      Estimation indicative · fiabilité {estimate.reliability} · mise à jour le{" "}
-      {new Date(estimate.updatedAt).toLocaleDateString("fr-FR")}
+      Estimation indicative de fiabilité {estimate.reliability}, mise à jour le{" "}
+      {new Date(estimate.updatedAt).toLocaleDateString("fr-FR")}.
     </p>
   );
 }
