@@ -6,21 +6,13 @@ import { SiteHeader } from "@/components/brand/SiteHeader";
 import { GOATCOUNTER_CODE, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
-/* Polices auto-hébergées (licence SIL OFL, voir src/fonts) : aucune requête vers un service tiers. */
-const display = localFont({
-  src: [
-    { path: "../fonts/dm-serif-display-latin-400-normal.woff2", weight: "400", style: "normal" },
-    { path: "../fonts/dm-serif-display-latin-400-italic.woff2", weight: "400", style: "italic" },
-  ],
-  variable: "--font-dm-serif",
-  display: "swap",
-  fallback: ["Georgia", "serif"],
-});
-
+/* Inter Tight, auto-hébergée (licence SIL OFL, voir src/fonts) : aucune requête vers un service tiers. */
 const sans = localFont({
-  src: "../fonts/manrope-latin-wght-normal.woff2",
-  weight: "200 800",
-  variable: "--font-manrope",
+  src: [
+    { path: "../fonts/inter-tight-latin-wght-normal.woff2", weight: "100 900", style: "normal" },
+    { path: "../fonts/inter-tight-latin-wght-italic.woff2", weight: "100 900", style: "italic" },
+  ],
+  variable: "--font-inter-tight",
   display: "swap",
 });
 
@@ -37,7 +29,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="fr" className={`${display.variable} ${sans.variable}`}>
+    <html lang="fr" className={sans.variable}>
       <body className="flex min-h-screen flex-col">
         <SiteHeader />
         <main id="contenu" className="flex-1">

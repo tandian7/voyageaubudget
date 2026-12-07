@@ -21,7 +21,7 @@ Variables de build : `NEXT_PUBLIC_BASE_PATH` (sous-dossier, `/voyageaubudget` su
 
 Direction « Modern Editorial × Playful Minimalism ». Les jetons (couleurs, polices, rayons) sont définis une seule fois dans `src/app/globals.css` ; les briques de marque (logo, en-tête, pied de page, icônes, illustrations) sont dans `src/components/brand/`.
 
-- **Polices** : DM Serif Display (titres) et Manrope (textes, chiffres), auto-hébergées dans `src/fonts/` (licence SIL OFL).
+- **Police** : Inter Tight pour tout le site (titres en graisse 500 et interlettrage serré), auto-hébergée dans `src/fonts/` (licence SIL OFL).
 - **Photos** : déposez une image dans `public/photos/` et déclarez-la dans `src/data/photos.ts` ; sans photo, chaque destination affiche une illustration générée.
 - **Ko-fi** : variable `NEXT_PUBLIC_KOFI_URL` (variable de dépôt `KOFI_URL` sur GitHub) ; le lien est masqué si elle est vide.
 

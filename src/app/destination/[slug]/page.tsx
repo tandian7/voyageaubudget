@@ -84,7 +84,7 @@ export default async function DestinationPage({ params }: Props) {
 
       {/* ——— Guide pratique ——— */}
       <section className="shell mt-20 space-y-8">
-        <SectionHeading num="02" eyebrow="Le guide" title={<>Bien préparer son voyage : <span className="text-coral-ink italic">{destination.name}</span></>} />
+        <SectionHeading num="02" eyebrow="Le guide" title={<>Bien préparer son voyage : <span className="text-coral-ink">{destination.name}</span></>} />
         <div className="grid gap-5 lg:grid-cols-12">
           <InfoCard title="Coûts de référence" className="bg-sage ring-0 lg:col-span-7">
             <p className="mb-4 font-semibold text-forest">

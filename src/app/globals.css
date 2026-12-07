@@ -25,9 +25,10 @@
   --color-sun-tint: #f4de9c;
   --color-sun-ink: #6b4e0e;
 
-  /* Typographies : chargées par next/font dans layout.tsx */
-  --font-display: var(--font-dm-serif), "Georgia", "Times New Roman", serif;
-  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  /* Typographie unique : Inter Tight (chargée par next/font dans layout.tsx).
+     « display » = la même famille, en graisse moyenne et interlettrage serré. */
+  --font-sans: var(--font-inter-tight), "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: var(--font-sans);
 
   --radius-card: 1.25rem;
   --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
@@ -49,13 +50,22 @@
   }
   body {
     @apply bg-cream font-sans text-ink antialiased;
-    font-feature-settings: "ss01", "cv11";
+    line-height: 1.6;
+    letter-spacing: -0.01em;
   }
   h1,
   h2,
   h3 {
-    @apply font-display font-normal tracking-tight text-forest;
+    @apply font-display text-forest;
+    font-weight: 500;
+    letter-spacing: -0.04em;
     text-wrap: balance;
+  }
+  h3 {
+    letter-spacing: -0.025em;
+  }
+  em {
+    font-style: normal;
   }
   p {
     text-wrap: pretty;
@@ -82,6 +92,12 @@
 }
 
 @layer components {
+  /* Textes « éditoriaux » hors titres (logo, tampons, grands chiffres) : même traitement que les titres */
+  .font-display {
+    font-weight: 500;
+    letter-spacing: -0.035em;
+  }
+
   .shell {
     @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
   }
@@ -91,12 +107,13 @@
     @apply inline-flex items-center gap-2 text-xs font-semibold tracking-[0.18em] text-muted uppercase;
   }
   .eyebrow-num {
-    @apply font-display text-base tracking-normal text-coral-ink normal-case;
+    @apply text-sm font-semibold tracking-normal text-coral-ink tabular-nums normal-case;
   }
 
-  /* Chiffres et prix : Manrope, chiffres tabulaires, hiérarchie marquée */
+  /* Chiffres et prix : Inter Tight, chiffres tabulaires, hiérarchie marquée */
   .figure {
-    @apply font-sans font-extrabold tracking-tight tabular-nums;
+    @apply font-sans font-semibold tabular-nums;
+    letter-spacing: -0.03em;
   }
 
   .card {
@@ -142,7 +159,8 @@
 
   /* Annotation manuscrite façon carnet de voyage */
   .annotation {
-    @apply font-display text-lg text-coral-ink italic;
+    @apply text-base font-medium text-coral-ink italic;
+    letter-spacing: -0.01em;
   }
 
   /* Texte long (méthodologie, pages légales) */

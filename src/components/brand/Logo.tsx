@@ -1,6 +1,6 @@
 /**
  * Logo VoyageAuBudget : un soleil-pièce traversé par une trajectoire de vol en
- * pointillés, suivi du nom en DM Serif Display.
+ * pointillés, suivi du nom en Inter Tight.
  */
 export function LogoMark({ className = "size-8", tone = "forest" }: { className?: string; tone?: "forest" | "cream" }) {
   const ink = tone === "forest" ? "#173F35" : "#F6F2E9";
@@ -19,7 +19,7 @@ export function Logo({ tone = "forest" }: { tone?: "forest" | "cream" }) {
     <span className="inline-flex items-center gap-2.5">
       <LogoMark tone={tone} />
       <span className={`font-display text-[1.35rem] leading-none tracking-tight ${tone === "forest" ? "text-forest" : "text-cream"}`}>
-        Voyage<span className={`italic ${tone === "forest" ? "text-coral-ink" : "text-coral-soft"}`}>au</span>Budget
+        Voyage<span className={`${tone === "forest" ? "text-coral-ink" : "text-coral-soft"}`}>au</span>Budget
       </span>
     </span>
   );

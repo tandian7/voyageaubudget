@@ -91,7 +91,7 @@ export default async function HomePage() {
         <SectionHeading
           num="01"
           eyebrow="Destinations à la une"
-          title={<>Partir loin, ou tout près. <span className="text-coral-ink italic">Toujours au juste prix.</span></>}
+          title={<>Partir loin, ou tout près. <span className="text-coral-ink">Toujours au juste prix.</span></>}
           intro="Budget estimé pour une semaine en solo, confort standard, au départ de Paris."
           action={<Link href="/destinations" className="btn-ghost">Les {destinations.length} destinations <ArrowIcon className="size-4" /></Link>}
         />
@@ -130,7 +130,7 @@ export default async function HomePage() {
             num="03"
             tone="dark"
             eyebrow="Outils"
-            title={<>Vos comptes de voyage, <span className="text-coral-soft italic">sans tableur.</span></>}
+            title={<>Vos comptes de voyage, <span className="text-coral-soft">sans tableur.</span></>}
             intro="Des outils simples, gratuits et sans inscription pour préparer votre budget avant de réserver."
           />
           <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
