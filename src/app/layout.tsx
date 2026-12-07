@@ -1,8 +1,28 @@
-import type { Metadata } from "next";
-import Link from "next/link";
+import type { Metadata, Viewport } from "next";
+import localFont from "next/font/local";
 import { Analytics } from "@/components/Analytics";
+import { SiteFooter } from "@/components/brand/SiteFooter";
+import { SiteHeader } from "@/components/brand/SiteHeader";
 import { GOATCOUNTER_CODE, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
 import "./globals.css";
+
+/* Polices auto-hébergées (licence SIL OFL, voir src/fonts) : aucune requête vers un service tiers. */
+const display = localFont({
+  src: [
+    { path: "../fonts/dm-serif-display-latin-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "../fonts/dm-serif-display-latin-400-italic.woff2", weight: "400", style: "italic" },
+  ],
+  variable: "--font-dm-serif",
+  display: "swap",
+  fallback: ["Georgia", "serif"],
+});
+
+const sans = localFont({
+  src: "../fonts/manrope-latin-wght-normal.woff2",
+  weight: "200 800",
+  variable: "--font-manrope",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(`${SITE_URL}/`),
@@ -11,37 +31,19 @@ export const metadata: Metadata = {
   openGraph: { siteName: SITE_NAME, locale: "fr_FR", type: "website" },
 };
 
+export const viewport: Viewport = {
+  themeColor: "#F6F2E9",
+};
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="fr">
+    <html lang="fr" className={`${display.variable} ${sans.variable}`}>
       <body className="flex min-h-screen flex-col">
-        <header className="border-b border-stone-200 bg-white">
-          <nav className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-4 py-3">
-            <Link href="/" className="text-lg font-bold text-brand-700">
-              Voyage<span className="text-sun">Au</span>Budget
-            </Link>
-            <div className="flex gap-4 text-sm font-medium text-stone-600">
-              <Link href="/destinations" className="hover:text-brand-600">Destinations</Link>
-              <Link href="/ou-partir-avec-1000-euros" className="hover:text-brand-600">Où partir avec 1 000 € ?</Link>
-              <Link href="/methodologie" className="hover:text-brand-600">Méthodologie</Link>
-            </div>
-          </nav>
-        </header>
-        <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-8">{children}</main>
-        <footer className="border-t border-stone-200 bg-white text-sm text-stone-500">
-          <div className="mx-auto max-w-5xl space-y-2 px-4 py-6">
-            <p>
-              Les montants affichés sont des <strong>estimations indicatives</strong>, pas des tarifs réservables.
-              Ils reposent sur des hypothèses explicites détaillées dans la{" "}
-              <Link href="/methodologie" className="underline">méthodologie</Link>.
-            </p>
-            <p className="flex flex-wrap gap-x-4">
-              <span>© {new Date().getFullYear()} {SITE_NAME}</span>
-              <Link href="/mentions-legales" className="underline">Mentions légales</Link>
-              <Link href="/confidentialite" className="underline">Confidentialité</Link>
-            </p>
-          </div>
-        </footer>
+        <SiteHeader />
+        <main id="contenu" className="flex-1">
+          {children}
+        </main>
+        <SiteFooter />
         {GOATCOUNTER_CODE && <Analytics code={GOATCOUNTER_CODE} />}
       </body>
     </html>

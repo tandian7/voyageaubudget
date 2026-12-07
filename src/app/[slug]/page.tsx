@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ArrowIcon } from "@/components/brand/Icons";
 import { ResultCard } from "@/components/ResultCard";
+import { PageHeader } from "@/components/ui/Editorial";
 import { destinationRepository } from "@/data/repository";
 import { formatEuros } from "@/domain/format";
 import { BUDGET_PAGE_AMOUNTS, BUDGET_PAGE_TRIP, budgetPageSlug, budgetPageSlugs, buildBudgetPage, parseBudgetSlug } from "@/domain/seo";
@@ -34,58 +36,67 @@ export default async function BudgetLandingPage({ params }: Props) {
   const loaded = await loadPage((await params).slug);
   if (!loaded) notFound();
   const { page, params: p } = loaded;
+  const other = p.travellers === 2 ? 1 : 2;
 
   return (
-    <div className="space-y-8">
-      <header className="space-y-3">
-        <h1 className="text-3xl font-bold">{page.h1}</h1>
-        <p className="max-w-3xl text-lg text-stone-600">
-          Pour {BUDGET_PAGE_TRIP.days} jours au départ de Paris en confort économique
-          {p.travellers === 2 ? ", à deux (une chambre double partagée)" : ", en solo"}, voici les destinations dont le
-          budget estimé — vol, hébergement, repas, transports, activités et marge pour imprévus — tient dans{" "}
-          {formatEuros(p.budget)}.
-        </p>
-      </header>
-
-      {page.results.length > 0 ? (
-        <ul className="space-y-3">
-          {page.results.map((r) => <ResultCard key={r.destination.slug} result={r} criteria={page.criteria} />)}
-        </ul>
-      ) : (
-        <div className="space-y-3">
-          <p className="rounded-lg bg-amber-50 p-3 text-amber-900">
-            Aucune de nos destinations ne tient dans ce budget pour {BUDGET_PAGE_TRIP.days} jours. La plus proche :
+    <>
+      <PageHeader
+        eyebrow={<><Link href="/inspirations" className="hover:text-forest">Inspirations</Link> <span aria-hidden>/</span> Par budget</>}
+        title={page.h1}
+        intro={
+          <p>
+            Pour {BUDGET_PAGE_TRIP.days} jours au départ de Paris en confort économique
+            {p.travellers === 2 ? ", à deux (une chambre double partagée)" : ", en solo"}, voici les destinations dont le
+            budget estimé — vol, hébergement, repas, transports, activités et marge pour imprévus — tient dans{" "}
+            {formatEuros(p.budget)}.
           </p>
-          {page.closest && (
-            <ul>
-              <ResultCard result={page.closest} criteria={page.criteria} />
-            </ul>
-          )}
+        }
+      >
+        <div className="mt-8 flex flex-wrap gap-2">
+          <span className="chip bg-forest text-cream ring-0 hover:bg-forest">{p.travellers === 2 ? "À deux" : "En solo"}</span>
+          <Link href={`/${budgetPageSlug({ budget: p.budget, travellers: other })}`} className="chip">
+            {other === 2 ? "Voir pour deux" : "Voir en solo"}
+          </Link>
         </div>
-      )}
+      </PageHeader>
 
-      <p className="text-sm text-stone-600">
-        Vos critères sont différents ?{" "}
-        <Link href={`/recherche?budget=${p.budget}&voyageurs=${p.travellers}`} className="text-brand-700 underline">
-          Lancez une recherche personnalisée
-        </Link>{" "}
-        (durée, ville de départ, confort, période).
-      </p>
+      <section className="shell space-y-8">
+        {page.results.length > 0 ? (
+          <ul className="space-y-4">
+            {page.results.map((r) => <ResultCard key={r.destination.slug} result={r} criteria={page.criteria} />)}
+          </ul>
+        ) : (
+          <div className="space-y-4">
+            <p className="rounded-2xl bg-sun-tint p-4 font-medium text-sun-ink">
+              Aucune de nos destinations ne tient dans ce budget pour {BUDGET_PAGE_TRIP.days} jours. La plus proche :
+            </p>
+            {page.closest && (
+              <ul>
+                <ResultCard result={page.closest} criteria={page.criteria} />
+              </ul>
+            )}
+          </div>
+        )}
 
-      <nav className="space-y-2">
-        <h2 className="text-lg font-semibold">Autres budgets</h2>
-        <div className="flex flex-wrap gap-2">
-          {BUDGET_PAGE_AMOUNTS.filter((b) => b !== p.budget).map((budget) => (
-            <Link
-              key={budget}
-              href={`/${budgetPageSlug({ budget, travellers: p.travellers })}`}
-              className="rounded-full bg-white px-3 py-1.5 text-sm ring-1 ring-stone-200 hover:ring-brand-500"
-            >
-              {formatEuros(budget)}{p.travellers === 2 ? " pour deux" : ""}
-            </Link>
-          ))}
+        <div className="flex flex-col gap-4 rounded-[var(--radius-card)] bg-sage p-6 sm:flex-row sm:items-center sm:justify-between">
+          <p className="font-display text-2xl text-forest">Vos critères sont différents ?</p>
+          <Link href={`/recherche?budget=${p.budget}&voyageurs=${p.travellers}`} className="btn-forest">
+            Lancez une recherche personnalisée <ArrowIcon className="size-4" />
+          </Link>
         </div>
-      </nav>
-    </div>
+        <p className="-mt-4 text-sm text-muted">Durée, ville de départ, confort, période : tout est ajustable.</p>
+
+        <nav aria-labelledby="autres-budgets" className="space-y-3 pt-6">
+          <h2 id="autres-budgets" className="text-3xl">Autres budgets</h2>
+          <div className="flex flex-wrap gap-2">
+            {BUDGET_PAGE_AMOUNTS.filter((b) => b !== p.budget).map((budget) => (
+              <Link key={budget} href={`/${budgetPageSlug({ budget, travellers: p.travellers })}`} className="chip">
+                {formatEuros(budget)}{p.travellers === 2 ? " pour deux" : ""}
+              </Link>
+            ))}
+          </div>
+        </nav>
+      </section>
+    </>
   );
 }

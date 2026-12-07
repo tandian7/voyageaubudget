@@ -6,7 +6,7 @@ import type { Destination, TripParams } from "@/domain/types";
 import { COMFORTS, LIMITS, ORIGINS } from "@/lib/trip-query";
 import { BudgetBreakdown } from "./BudgetBreakdown";
 
-const field = "mt-1 w-full rounded-lg border border-stone-300 bg-white px-3 py-2";
+const field = "field";
 
 export function BudgetCalculator({ destination, initial }: { destination: Destination; initial: TripParams }) {
   const [params, setParams] = useState<TripParams>(initial);
@@ -14,23 +14,23 @@ export function BudgetCalculator({ destination, initial }: { destination: Destin
   const estimate = estimateTripBudget(destination, params);
 
   return (
-    <div className="space-y-5 rounded-2xl bg-white p-5 shadow-sm ring-1 ring-stone-200">
-      <div className="grid gap-3 sm:grid-cols-4">
-        <label className="text-sm font-medium">
+    <div className="card space-y-6 p-5 sm:p-7">
+      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <label className="field-label">
           Départ
           <select className={field} value={params.origin} onChange={(e) => set("origin", e.target.value as TripParams["origin"])}>
             {Object.entries(ORIGINS).map(([v, l]) => <option key={v} value={v}>{l}</option>)}
           </select>
         </label>
-        <label className="text-sm font-medium">
+        <label className="field-label">
           Durée (jours)
           <NumberInput value={params.days} {...LIMITS.days} onCommit={(n) => set("days", n)} />
         </label>
-        <label className="text-sm font-medium">
+        <label className="field-label">
           Voyageurs
           <NumberInput value={params.travellers} {...LIMITS.travellers} onCommit={(n) => set("travellers", n)} />
         </label>
-        <label className="text-sm font-medium">
+        <label className="field-label">
           Confort
           <select className={field} value={params.comfort} onChange={(e) => set("comfort", e.target.value as TripParams["comfort"])}>
             {Object.entries(COMFORTS).map(([v, l]) => <option key={v} value={v}>{l}</option>)}

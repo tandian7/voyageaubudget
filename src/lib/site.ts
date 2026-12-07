@@ -8,3 +8,7 @@ export const SITE_TAGLINE = "Découvrez où partir selon votre budget.";
 export const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "";
 /** Code du site GoatCounter (mesure d'audience sans cookies) ; vide = désactivée. */
 export const GOATCOUNTER_CODE = process.env.NEXT_PUBLIC_GOATCOUNTER_CODE ?? "";
+/** Signature de marque, reprise dans le pied de page. */
+export const SITE_SIGNATURE = "Voyager mieux. Dépenser juste.";
+/** Page Ko-fi pour soutenir le site ; vide = lien masqué. */
+export const KOFI_URL = process.env.NEXT_PUBLIC_KOFI_URL ?? "";

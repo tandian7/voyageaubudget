@@ -28,6 +28,7 @@ jobs:
       NEXT_PUBLIC_SITE_URL: https://tandian7.github.io/voyageaubudget
       NEXT_PUBLIC_CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
       NEXT_PUBLIC_GOATCOUNTER_CODE: ${{ vars.GOATCOUNTER_CODE }}
+      NEXT_PUBLIC_KOFI_URL: ${{ vars.KOFI_URL }}
     steps:
       - uses: actions/checkout@v5
         with:
