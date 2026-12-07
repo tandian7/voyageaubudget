@@ -13,7 +13,7 @@ npm run build
 ```
 
 Le site est exporté en statique (`out/`) et déployé sur GitHub Pages par `.github/workflows/deploy.yml` à chaque push sur `main` :
-https://lansanacisse.github.io/voyageaubudget/
+https://tandian7.github.io/voyageaubudget/
 
 Variables de build : `NEXT_PUBLIC_BASE_PATH` (sous-dossier, `/voyageaubudget` sur GitHub Pages, vide en local) et `NEXT_PUBLIC_SITE_URL` (URL publique, utilisée pour le sitemap et les URL canoniques).
 

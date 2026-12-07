@@ -25,7 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       NEXT_PUBLIC_BASE_PATH: /voyageaubudget
-      NEXT_PUBLIC_SITE_URL: https://lansanacisse.github.io/voyageaubudget
+      NEXT_PUBLIC_SITE_URL: https://tandian7.github.io/voyageaubudget
       NEXT_PUBLIC_CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
       NEXT_PUBLIC_GOATCOUNTER_CODE: ${{ vars.GOATCOUNTER_CODE }}
     steps:

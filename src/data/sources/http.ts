@@ -1,4 +1,4 @@
-const USER_AGENT = "VoyageAuBudget-data-bot (+https://github.com/lansanacisse/voyageaubudget)";
+const USER_AGENT = "VoyageAuBudget-data-bot (+https://github.com/tandian7/voyageaubudget)";
 
 export async function fetchText(url: string): Promise<string> {
   const response = await fetch(url, { headers: { "User-Agent": USER_AGENT } });
