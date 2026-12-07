@@ -32,8 +32,8 @@ export function ResultCard({ result, criteria, highlight = false }: { result: Se
             )}
           </div>
           <p className="text-sm text-muted">
-            {destination.region} · {destination.flightDurationHours.toLocaleString("fr-FR")} h de vol ·{" "}
-            <span className="font-semibold text-ink">{formatEuros(estimate.perPerson)}</span> / pers.
+            {destination.region}, {destination.flightDurationHours.toLocaleString("fr-FR")} h de vol,{" "}
+            <span className="font-semibold text-ink">{formatEuros(estimate.perPerson)}</span> par personne
           </p>
           <EstimateNotice estimate={estimate} />
         </div>

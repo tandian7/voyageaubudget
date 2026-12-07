@@ -24,7 +24,7 @@ export function BudgetIdeaCard({ idea, tone = "paper" }: { idea: BudgetInspirati
         <span className="text-4xl text-coral-ink"> €</span>
       </h3>
       <p className="mt-3 text-sm font-semibold text-ink/80">
-        {criteria.days} jours en solo · confort économique · départ de Paris
+        {criteria.days} jours en solo au départ de Paris, en confort économique
       </p>
 
       {fitting.length > 0 ? (
