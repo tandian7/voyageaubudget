@@ -23,7 +23,6 @@ Direction « Modern Editorial × Playful Minimalism ». Les jetons (couleurs, po
 
 - **Police** : Inter Tight pour tout le site (titres en graisse 500 et interlettrage serré), auto-hébergée dans `src/fonts/` (licence SIL OFL).
 - **Photos** : déposez une image dans `public/photos/` et déclarez-la dans `src/data/photos.ts` ; sans photo, chaque destination affiche une illustration générée.
-- **Ko-fi** : variable `NEXT_PUBLIC_KOFI_URL` (variable de dépôt `KOFI_URL` sur GitHub) ; le lien est masqué si elle est vide.
 
 ## Organisation
 
