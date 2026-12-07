@@ -22,8 +22,8 @@ export function SourcesList({ destination }: { destination: Destination }) {
             <span className="font-bold text-forest">{label}</span>
             <span>
               {e.source}
-              <span className="text-muted">
-                {" "}(mise à jour le {new Date(e.updatedAt).toLocaleDateString("fr-FR")}, fiabilité {e.reliability})
+              <span className="block text-xs text-muted">
+                Mise à jour le {new Date(e.updatedAt).toLocaleDateString("fr-FR")}, fiabilité {e.reliability}.
               </span>
             </span>
           </li>

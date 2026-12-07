@@ -67,7 +67,7 @@ export default async function BudgetLandingPage({ params }: Props) {
         ) : (
           <div className="space-y-4">
             <p className="rounded-2xl bg-sun-tint p-4 font-medium text-sun-ink">
-              Aucune de nos destinations ne tient dans ce budget pour {BUDGET_PAGE_TRIP.days} jours. La plus proche :
+              Aucune de nos destinations ne tient dans ce budget pour {BUDGET_PAGE_TRIP.days} jours. Voici la plus proche.
             </p>
             {page.closest && (
               <ul>

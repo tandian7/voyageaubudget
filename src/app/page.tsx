@@ -136,7 +136,7 @@ export default async function HomePage() {
               title="Calculateur de séjour"
               text="Changez la durée, le nombre de voyageurs, la ville de départ ou le confort, l'estimation suit en direct."
               href={`/destination/${hero.d.slug}#calculateur`}
-              cta={`Essayer avec ${hero.d.name}`}
+              cta="Ouvrir le calculateur"
             />
             <ToolCard
               icon={<PieIcon className="size-6" />}

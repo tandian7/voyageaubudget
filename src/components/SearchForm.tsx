@@ -38,7 +38,7 @@ export function SearchForm({
         </Cell>
         <Cell label="Destination souhaitée">
           <select name="destination" defaultValue={selectedDestination ?? ""} className="cell-input">
-            <option value="">Toutes, surprenez-moi</option>
+            <option value="">Toutes les destinations</option>
             {destinations.map((d) => <option key={d.slug} value={d.slug}>{d.name}</option>)}
           </select>
         </Cell>

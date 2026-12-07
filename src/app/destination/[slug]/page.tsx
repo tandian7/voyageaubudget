@@ -63,10 +63,10 @@ export default async function DestinationPage({ params }: Props) {
           </h1>
           <p className="max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">{destination.summary}</p>
           <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl bg-line ring-1 ring-line sm:grid-cols-4">
-            <KeyFigure icon={<CoinIcon className="size-4" />} label="Par jour, solo" value={`~${formatEuros(reference.perDay)}`} />
-            <KeyFigure icon={<PlaneIcon className="size-4" />} label="Vol A/R Paris" value={`~${formatEuros(c.flight.paris.value)}`} />
-            <KeyFigure icon={<ClockIcon className="size-4" />} label="Durée conseillée" value={recommendedStay(destination.flightDurationHours)} small />
-            <KeyFigure icon={<CalendarIcon className="size-4" />} label="Temps de vol" value={`${destination.flightDurationHours.toLocaleString("fr-FR")} h`} />
+            <KeyFigure icon={<CoinIcon className="size-4" />} label="Par jour, solo" value={formatEuros(reference.perDay)} />
+            <KeyFigure icon={<PlaneIcon className="size-4" />} label="Vol depuis Paris" value={formatEuros(c.flight.paris.value)} />
+            <KeyFigure icon={<CalendarIcon className="size-4" />} label="Durée conseillée" value={recommendedStay(destination.flightDurationHours)} small />
+            <KeyFigure icon={<ClockIcon className="size-4" />} label="Temps de vol" value={`${destination.flightDurationHours.toLocaleString("fr-FR")} h`} />
           </dl>
         </div>
         <div className="rise-2 relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-t-[999px] rounded-b-[2rem] ring-1 ring-line lg:max-w-none">
@@ -91,12 +91,12 @@ export default async function DestinationPage({ params }: Props) {
               Comptez environ {formatEuros(reference.perDay)} par jour en solo, vol compris, sur une base de 7 jours en confort standard.
             </p>
             <ul className="divide-y divide-ink/10">
-              <CostRow label="Vol A/R depuis Paris" value={`~${formatEuros(c.flight.paris.value)} / pers.`} />
-              <CostRow label="Hébergement (chambre double / nuit)" value={`${formatEuros(c.accommodationPerNight.economique.value)} à ${formatEuros(c.accommodationPerNight.confort.value)}`} />
-              <CostRow label="Repas / jour / pers." value={`${formatEuros(c.mealsPerDay.economique.value)} à ${formatEuros(c.mealsPerDay.confort.value)}`} />
-              <CostRow label="Transport local / jour" value={`~${formatEuros(c.localTransportPerDay.value)}`} />
-              <CostRow label="Activités et entrées / jour" value={`~${formatEuros(c.activitiesPerDay.value)}`} />
-              <CostRow label="Excursion à la journée" value={`~${formatEuros(c.excursion.value)}`} />
+              <CostRow label="Vol aller-retour depuis Paris, par personne" value={formatEuros(c.flight.paris.value)} />
+              <CostRow label="Chambre double, par nuit" value={`${formatEuros(c.accommodationPerNight.economique.value)} à ${formatEuros(c.accommodationPerNight.confort.value)}`} />
+              <CostRow label="Repas, par jour et par personne" value={`${formatEuros(c.mealsPerDay.economique.value)} à ${formatEuros(c.mealsPerDay.confort.value)}`} />
+              <CostRow label="Transport local, par jour" value={formatEuros(c.localTransportPerDay.value)} />
+              <CostRow label="Activités et entrées, par jour" value={formatEuros(c.activitiesPerDay.value)} />
+              <CostRow label="Excursion à la journée" value={formatEuros(c.excursion.value)} />
             </ul>
             <EstimateNotice estimate={reference} className="mt-3" />
           </InfoCard>
@@ -113,8 +113,7 @@ export default async function DestinationPage({ params }: Props) {
                 );
               })}
             </ol>
-            <p className="mt-4">{destination.bestMonths.map((m) => MONTHS[m - 1]).join(", ")}.</p>
-            <p className="mt-2 text-muted">{destination.climate}</p>
+            <p className="mt-4 text-muted">{destination.climate}</p>
           </InfoCard>
 
           <InfoCard title="Incontournables" className="lg:col-span-5">
@@ -131,7 +130,7 @@ export default async function DestinationPage({ params }: Props) {
           <InfoCard title="Formalités et infos pratiques" className="lg:col-span-7">
             <p>{destination.entryRequirements}</p>
             <p className="mt-3 font-semibold text-forest">
-              Monnaie : {destination.localCurrency}. Comptez environ {destination.flightDurationHours.toLocaleString("fr-FR")} h de vol depuis Paris.
+              Monnaie : {destination.localCurrency}
             </p>
           </InfoCard>
 
@@ -139,7 +138,7 @@ export default async function DestinationPage({ params }: Props) {
             <ul className="space-y-3">
               {destination.tips.map((t) => (
                 <li key={t} className="flex gap-3">
-                  <span aria-hidden className="mt-1 grid size-5 shrink-0 place-items-center rounded-full bg-coral text-[0.7rem] font-bold text-ink">✓</span>
+                  <span aria-hidden className="mt-2 size-2 shrink-0 rounded-full bg-coral" />
                   <span>{t}</span>
                 </li>
               ))}

@@ -18,9 +18,13 @@ describe("destinationsInSeason", () => {
     { slug: "b", bestMonths: [6] },
     { slug: "c", bestMonths: [12, 5] },
   ];
-  it("retient les destinations dont un meilleur mois tombe dans la saison", () => {
+  it("retient les destinations à leur meilleur sur au moins deux mois de la saison", () => {
     const hiver = SEASONS.find((s) => s.key === "hiver")!;
-    expect(destinationsInSeason(ds, hiver.months).map((d) => d.slug)).toEqual(["a", "c"]);
+    expect(destinationsInSeason(ds, hiver.months).map((d) => d.slug)).toEqual(["a"]);
+  });
+  it("se contente d'un mois quand aucune destination n'en a deux", () => {
+    const ete = SEASONS.find((s) => s.key === "ete")!;
+    expect(destinationsInSeason(ds, ete.months).map((d) => d.slug)).toEqual(["b"]);
   });
 });
 

@@ -33,6 +33,7 @@ export default async function InspirationsPage() {
       />
 
       <section className="shell space-y-8">
+        <SectionHeading title="Trois budgets, trois idées" intro="Pour un départ de Paris en solo et en confort économique." />
         <ul className="grid gap-5 md:grid-cols-3">
           {ideas.map((idea, i) => (
             <li key={idea.budget}>
@@ -44,7 +45,7 @@ export default async function InspirationsPage() {
 
       <section className="shell mt-24 space-y-8">
         <SectionHeading
-          title="Où partir avec…"
+          title="Les guides par budget"
           intro={`Chaque guide suppose ${BUDGET_PAGE_TRIP.days} jours au départ de Paris, en confort économique.`}
         />
         <ul className="grid gap-px overflow-hidden rounded-[var(--radius-card)] bg-line ring-1 ring-line sm:grid-cols-2 lg:grid-cols-3">
@@ -69,8 +70,10 @@ export default async function InspirationsPage() {
               <li key={month} className="card flex flex-col gap-3 p-5">
                 <div className="flex items-baseline justify-between">
                   <h3 className="text-2xl capitalize">{month}</h3>
-                  <span className="text-xs font-bold text-muted">{list.length} destination{list.length > 1 ? "s" : ""}</span>
                 </div>
+                {list.length === 0 && (
+                  <p className="text-sm text-muted">Aucune destination de notre sélection n&apos;est à son meilleur ce mois-ci.</p>
+                )}
                 <ul className="flex flex-wrap gap-1.5">
                   {list.map((d) => (
                     <li key={d.slug}>
@@ -94,7 +97,11 @@ function GuideLink({ href, label, count }: { href: string; label: string; count:
   return (
     <Link href={href} className="group rounded-xl bg-sage/60 p-3 transition hover:bg-forest hover:text-cream">
       <span className="block text-xs font-bold tracking-wider uppercase opacity-80">{label}</span>
-      <span className="figure text-lg">{count}</span> <span className="text-sm">destination{count > 1 ? "s" : ""}</span>
+      {count > 0 ? (
+        <><span className="figure text-lg">{count}</span> <span className="text-sm">destination{count > 1 ? "s" : ""}</span></>
+      ) : (
+        <span className="text-sm">Aucune pour l&apos;instant</span>
+      )}
     </Link>
   );
 }

@@ -19,9 +19,15 @@ export const SEASONS = [
   { key: "hiver", label: "Hiver", months: [12, 1, 2] },
 ] as const;
 
-/** Destinations dont au moins un des mois de la saison fait partie des meilleurs mois. */
+/**
+ * Destinations à leur meilleur pendant la saison : au moins deux de ses trois mois
+ * figurent parmi leurs meilleurs mois. Si aucune ne remplit cette condition, on se
+ * contente d'un mois sur trois, pour ne jamais laisser une saison vide.
+ */
 export function destinationsInSeason<T extends Pick<Destination, "bestMonths">>(destinations: T[], months: readonly number[]): T[] {
-  return destinations.filter((d) => d.bestMonths.some((m) => months.includes(m)));
+  const overlap = (d: T) => d.bestMonths.filter((m) => months.includes(m)).length;
+  const strong = destinations.filter((d) => overlap(d) >= 2);
+  return strong.length ? strong : destinations.filter((d) => overlap(d) >= 1);
 }
 
 export interface BudgetInspiration {

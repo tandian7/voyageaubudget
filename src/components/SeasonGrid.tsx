@@ -27,7 +27,6 @@ export function SeasonGrid({ destinations }: { destinations: Destination[] }) {
               <div className="flex items-center gap-3">
                 <span aria-hidden className={`size-3 rounded-full ${SEASON_ACCENT[season.key]}`} />
                 <p className="font-display text-2xl text-forest">{season.label}</p>
-                <span className="ml-auto figure text-sm text-muted">{list.length}</span>
               </div>
               <p className="text-xs font-semibold tracking-wide text-muted uppercase">{season.months.map((m) => MONTHS[m - 1]).join(", ")}</p>
               <ul className="flex flex-wrap gap-1.5">
