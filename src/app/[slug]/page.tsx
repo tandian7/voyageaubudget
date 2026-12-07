@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowIcon } from "@/components/brand/Icons";
 import { ResultCard } from "@/components/ResultCard";
 import { PageHeader } from "@/components/ui/Editorial";
 import { destinationRepository } from "@/data/repository";
@@ -81,7 +80,7 @@ export default async function BudgetLandingPage({ params }: Props) {
         <div className="flex flex-col gap-4 rounded-[var(--radius-card)] bg-sage p-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="font-display text-2xl text-forest">Vos critères sont différents ?</p>
           <Link href={`/recherche?budget=${p.budget}&voyageurs=${p.travellers}`} className="btn-forest">
-            Lancez une recherche personnalisée <ArrowIcon className="size-4" />
+            Lancez une recherche personnalisée
           </Link>
         </div>
         <p className="-mt-4 text-sm text-muted">Vous pouvez modifier la durée, la ville de départ, le confort et la période.</p>

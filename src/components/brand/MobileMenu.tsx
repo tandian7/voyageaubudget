@@ -32,7 +32,6 @@ export function MobileMenu({ links }: { links: readonly { href: string; label: s
                 className="flex items-center justify-between py-4 font-display text-2xl text-forest"
               >
                 {l.label}
-                <span aria-hidden className="text-coral-ink">→</span>
               </Link>
             </li>
           ))}

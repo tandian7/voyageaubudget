@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { DestinationVisual } from "@/components/brand/DestinationVisual";
-import { ArrowIcon, CalculatorIcon, CompareIcon, CompassIcon, PieIcon } from "@/components/brand/Icons";
+import { CalculatorIcon, CompareIcon, CompassIcon, PieIcon } from "@/components/brand/Icons";
 import { BudgetIdeaCard } from "@/components/BudgetIdeaCard";
 import { DestinationCard } from "@/components/DestinationCard";
 import { SearchForm } from "@/components/SearchForm";
@@ -87,7 +87,7 @@ export default async function HomePage() {
         <SectionHeading
           title={<>Partir loin, ou tout près. <span className="text-coral-ink">Toujours au juste prix.</span></>}
           intro="Budget estimé pour une semaine en solo, confort standard, au départ de Paris."
-          action={<Link href="/destinations" className="btn-ghost">Les {destinations.length} destinations <ArrowIcon className="size-4" /></Link>}
+          action={<Link href="/destinations" className="btn-ghost">Les {destinations.length} destinations</Link>}
         />
         <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {featured.map(({ d, est }, i) => (
@@ -103,7 +103,7 @@ export default async function HomePage() {
         <SectionHeading
           title="Où partir avec…"
           intro="Des idées calculées à partir de nos estimations, pour un départ de Paris en solo et en confort économique."
-          action={<Link href="/inspirations" className="btn-ghost">Toutes les idées <ArrowIcon className="size-4" /></Link>}
+          action={<Link href="/inspirations" className="btn-ghost">Toutes les idées</Link>}
         />
         <ul className="grid gap-5 md:grid-cols-3">
           {ideas.map((idea, i) => (
@@ -181,8 +181,8 @@ function ToolCard({ icon, title, text, href, cta }: { icon: React.ReactNode; tit
         <span className="grid size-12 place-items-center rounded-full bg-coral text-ink">{icon}</span>
         <h3 className="text-2xl text-cream">{title}</h3>
         <p className="text-sm leading-relaxed text-sage">{text}</p>
-        <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-cream transition-all group-hover:gap-2.5">
-          {cta} <ArrowIcon className="size-4 text-coral-soft" />
+        <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-cream underline-offset-4 group-hover:underline">
+          {cta}
         </span>
       </Link>
     </li>

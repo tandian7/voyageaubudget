@@ -3,7 +3,6 @@ import type { BudgetInspiration } from "@/domain/editorial";
 import { formatEuros } from "@/domain/format";
 import { BUDGET_PAGE_AMOUNTS, budgetPageSlug } from "@/domain/seo";
 import { toTripQuery } from "@/lib/trip-query";
-import { ArrowIcon } from "./brand/Icons";
 
 const TONES = {
   sage: "bg-sage",
@@ -53,8 +52,8 @@ export function BudgetIdeaCard({ idea, tone = "paper" }: { idea: BudgetInspirati
       )}
 
       <div className="mt-auto flex flex-wrap items-center gap-x-4 gap-y-2 pt-5">
-        <Link href={searchHref} className="inline-flex items-center gap-1.5 text-sm font-bold text-coral-ink transition-all hover:gap-2.5">
-          Ajuster ces critères <ArrowIcon className="size-4" />
+        <Link href={searchHref} className="inline-flex items-center gap-1.5 text-sm font-bold text-coral-ink underline-offset-4 hover:underline">
+          Ajuster ces critères
         </Link>
         {hasLanding && (
           <Link href={`/${budgetPageSlug({ budget, travellers: 1 })}`} className="text-sm font-semibold text-muted underline underline-offset-4 hover:text-forest">
